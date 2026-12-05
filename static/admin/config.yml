@@ -207,6 +207,7 @@ collections:
 
   - name: cv
     label: CV
+    i18n: true
     files:
       - name: cv
         label: Curriculum vitae

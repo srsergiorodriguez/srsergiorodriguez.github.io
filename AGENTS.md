@@ -1,7 +1,7 @@
 # AGENTS.md — repo working notes
 
 Audience: AI agents and future maintainers. Read this first.
-Status: overhaul implemented; the Pages source switch and first Actions deploy are pending.
+Status: overhaul implemented; Pages deploys from Actions.
 Budget: 120 lines, 100 chars/line.
 
 ## Read order
