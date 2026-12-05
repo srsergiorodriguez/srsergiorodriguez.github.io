@@ -1,0 +1,32 @@
+{
+  "es": {
+    "title": "Lluvia de sol",
+    "summary": "Una historia coral en la que varios personajes cotidianos se cruzan y tienen pequeños momentos de conexión y fricción",
+    "category": "books",
+    "year": 2026,
+    "cv": "short",
+    "url": "",
+    "media": {
+      "src": "/media/lluviaDeSol.jpeg",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    "order": null
+  },
+  "en": {
+    "title": "Lluvia de sol",
+    "summary": "A coral story where multiple, everyday life characters find small moments of connection and friction.",
+    "category": "books",
+    "year": 2026,
+    "cv": "short",
+    "url": "",
+    "media": {
+      "src": "/media/lluviaDeSol.jpeg",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    "order": null
+  }
+}
