@@ -58,7 +58,7 @@
 	@media print {
 		.print-page {
 			max-width: none;
-			padding: 0.55in 0.6in;
+			padding: 0;
 		}
 	}
 </style>
