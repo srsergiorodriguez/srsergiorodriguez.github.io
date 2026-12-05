@@ -19,9 +19,13 @@
 		return isShort ? items.filter((item) => item.featured) : items;
 	}
 
-	const publications = $derived(
-		isShort ? cv.publications.filter((publication) => publication.featured) : cv.publications
-	);
+	const publications = $derived.by(() => {
+		if (!isShort) return cv.publications;
+
+		const featured = cv.publications.filter((publication) => publication.featured);
+		const rest = cv.publications.filter((publication) => !publication.featured);
+		return [...featured, ...rest].slice(0, 3);
+	});
 </script>
 
 {#snippet cvItem(item: CVItem)}
