@@ -53,6 +53,7 @@ npm run build:all  # build + cv:pdf
 - Respect `prefers-reduced-motion`; no essential information only in motion.
 - 3D/WebGL stays behind a lazy skin and a fallback; no 3D dependency in `ui/` or `content/`.
 - Docs: ≤120 lines/file, ≤100 chars/line. Update them with the code.
+- `src/content/` is Prettier-ignored because Sveltia owns its JSON formatting.
 
 ## Structure
 

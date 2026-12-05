@@ -6,3 +6,4 @@ static/media/
 static/cv/
 *.md
 .vscode/
+src/content/
