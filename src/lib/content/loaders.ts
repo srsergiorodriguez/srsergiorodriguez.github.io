@@ -58,9 +58,18 @@ function parseCollection<T>(
 	return entries;
 }
 
-function localize<T>(entry: WithLocales<T>, locale: Locale): T {
-	if (locale === 'es') return entry.es;
-	return { ...entry.es, ...(entry.en ?? {}) };
+function localize<T extends { title: string; summary?: string }>(
+	entry: WithLocales<T>,
+	locale: Locale
+): T {
+	const base = entry.es;
+	if (locale === 'es') return base;
+
+	const merged = { ...base, ...(entry.en ?? {}) };
+	if (!merged.title?.trim()) merged.title = base.title;
+	if (!merged.summary?.trim()) merged.summary = base.summary;
+
+	return merged;
 }
 
 const academicModules = import.meta.glob('/src/content/academic/*.json', {

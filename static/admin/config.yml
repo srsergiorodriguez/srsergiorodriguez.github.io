@@ -30,7 +30,7 @@ collections:
     preview_path: /academic
     sortable_fields: [year, title]
     fields:
-      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: title, label: Title, widget: string, i18n: true, required: [es] }
       - { name: summary, label: Abstract, widget: text, i18n: true, required: false }
       - { name: year, label: Year, widget: number, i18n: sync, step: 1, min: 1900, max: 2100 }
       - name: type
@@ -80,7 +80,7 @@ collections:
     preview_path: /code
     sortable_fields: [order, title]
     fields:
-      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: title, label: Title, widget: string, i18n: true, required: [es] }
       - { name: summary, label: Summary, widget: text, i18n: true, required: false }
       - name: category
         label: Category
@@ -126,7 +126,7 @@ collections:
     preview_path: /comics
     sortable_fields: [year, title]
     fields:
-      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: title, label: Title, widget: string, i18n: true, required: [es] }
       - { name: summary, label: Summary, widget: text, i18n: true, required: false }
       - name: category
         label: Category
@@ -189,7 +189,7 @@ collections:
             i18n: true
             fields: &cv_item_fields
               - { name: period, label: Period, widget: string, i18n: true }
-              - { name: title, label: Title, widget: string, i18n: true }
+              - { name: title, label: Title, widget: string, i18n: true, required: [es] }
               - {
                   name: institution,
                   label: Institution,
