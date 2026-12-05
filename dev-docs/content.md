@@ -91,15 +91,15 @@ build/cv/cv-{es,en}-{short,long}.pdf
 ```
 
 - `cv.json`: `headline`, `contact`, `updated`, `education[]`, `research[]`,
-  `teachingSummary`, `publications[]`, `creative[]`, `software[]`, `awards[]`, `service[]`.
-- Each CV item has `featured`; the short form shows featured outputs and all education
-  and research. The long form shows everything.
+  `teachingSummary`, `creative[]`, `software[]`, `awards[]`, `service[]`.
+- Publications are derived from the academic collection; short takes featured entries,
+  long takes all.
+- Each CV item has `featured`; short shows featured outputs, long shows everything.
 - `/cv` renders the selected form as HTML; `/cv/print/{short,long}` is print-only:
   US Letter, 0.55 in margins, no grid, page breaks, visible links, PDF title.
 - `scripts/build-cv.mjs` serves `build/`, waits for fonts and prints both forms/locales.
 - `npm run build:all` runs `build` then `cv:pdf`; CI installs Chromium and uploads
-  `build/`. PDFs are generated, never committed. Fallback: “Print” calls `window.print()`;
-  hide the PDF link if missing. If print quality falls short, evaluate Typst.
+  `build/`. PDFs are generated, never committed; “Print” calls `window.print()`.
 
 ## Media and security
 

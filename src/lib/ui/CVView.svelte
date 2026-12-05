@@ -72,6 +72,7 @@
 		class="cv-section"
 		class:cv-section--creative={kind === 'creative'}
 		class:cv-section--software={kind === 'software'}
+		class:cv-section--awards={kind === 'awards'}
 	>
 		<h2 class="cv-section__title">{title}</h2>
 		<div class="cv-section__body">
@@ -132,7 +133,7 @@
 		</div>
 	</section>
 
-	{@render listSection(t(lang, 'cv.section.awards'), pick(cv.content.awards))}
+	{@render listSection(t(lang, 'cv.section.awards'), pick(cv.content.awards), 'awards')}
 	{@render listSection(t(lang, 'cv.section.service'), pick(cv.content.service))}
 </article>
 
@@ -394,6 +395,10 @@
 		.cv--print.cv--long .cv-section--creative,
 		.cv--print.cv--long .cv-section--software {
 			break-inside: avoid;
+		}
+
+		.cv--print.cv--long .cv-section--awards {
+			break-before: page;
 		}
 	}
 

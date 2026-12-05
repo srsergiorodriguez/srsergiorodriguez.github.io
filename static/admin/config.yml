@@ -265,11 +265,6 @@ collections:
             widget: list
             i18n: true
             fields: *cv_item_fields
-          - name: publications
-            label: Publications
-            widget: list
-            i18n: sync
-            field: { name: slug, label: Academic entry slug, widget: string }
           - name: creative
             label: Creative work
             widget: list

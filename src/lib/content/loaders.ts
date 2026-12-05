@@ -156,10 +156,7 @@ export function getComics(locale: Locale): ComicsItem[] {
 
 export function getCV(locale: Locale): CVView {
 	const academic = getAcademic(locale);
-	const bySlug = new Map(academic.map((entry) => [entry.slug, entry]));
-	const publications = cv[locale].publications
-		.map((slug) => bySlug.get(slug))
-		.filter((entry): entry is AcademicItem => Boolean(entry));
+	const publications = academic;
 
 	const content = cv[locale];
 	return {

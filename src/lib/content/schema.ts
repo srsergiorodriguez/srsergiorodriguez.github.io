@@ -110,7 +110,6 @@ const cvLocaleSchema = z.object({
 	education: z.array(cvItemSchema),
 	teachingSummary: z.string(),
 	research: z.array(cvItemSchema),
-	publications: z.array(z.string()),
 	creative: z.array(cvItemSchema),
 	software: z.array(cvItemSchema),
 	awards: z.array(cvItemSchema),
