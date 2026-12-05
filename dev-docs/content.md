@@ -8,7 +8,6 @@ Budget: 120 lines, 100 chars/line.
 ```text
 src/content/{academic,code,comics,music}/<slug>.json
 src/content/cv/cv.json
-src/content/site/site.json
 static/media/<collection>/<slug>/<file>
 ```
 
@@ -17,11 +16,10 @@ static/media/<collection>/<slug>/<file>
 | Collection | Key fields | Public surface |
 | --- | --- | --- |
 | `academic` | title, year, type, venue, language, doi/url, authors, topics | `/academic` |
-| `code` | title, category, year, summary, url, repo, media, topics | `/code` |
-| `comics` | title, category, year, summary, url, media | `/comics` |
-| `music` | title, category, year, summary, url, repo, media | `/music` |
-| `cv` | education, research, outputs, teaching, awards, service | `/cv` |
-| `site` | nav labels, intros, social links, SEO defaults | shell, metadata |
+| `code` | title, category, year, cv, summary, url, media | `/code` |
+| `comics` | title, category, year, cv, summary, url, media | `/comics` |
+| `music` | title, category, year, cv, summary, url, media | `/music` |
+| `cv` | education, research, teaching, awards, service | `/cv` |
 
 `type`, `category` and `language` are closed enums; `topics` is a list of normalized
 strings. Future collections need a page, a schema and a CMS block before they exist.
@@ -91,10 +89,11 @@ build/cv/cv-{es,en}-{short,long}.pdf
 ```
 
 - `cv.json`: `headline`, `contact`, `updated`, `education[]`, `research[]`,
-  `teachingSummary`, `creative[]`, `software[]`, `awards[]`, `service[]`.
-- Publications are derived from the academic collection; short takes featured entries,
-  long takes all.
-- Each CV item has `featured`; short shows featured outputs, long shows everything.
+  `teachingSummary`, `awards[]`, `service[]`.
+- Publications derive from academic; software from code; creative work from comics plus
+  music albums, songs and projects.
+- Each Code/Comics/Music entry has `cv` = `none`, `long` or `short`; the short CV shows
+  `short`, the long CV shows both. `featured` on CV-specific items controls short sections.
 - `/cv` renders the selected form as HTML; `/cv/print/{short,long}` is print-only:
   US Letter, 0.55 in margins, no grid, page breaks, visible links, PDF title.
 - `scripts/build-cv.mjs` serves `build/`, waits for fonts and prints both forms/locales.

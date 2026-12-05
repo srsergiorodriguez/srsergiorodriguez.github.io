@@ -80,64 +80,6 @@
 				"featured": false
 			}
 		],
-		"creative": [
-			{
-				"period": "2023, 2025",
-				"title": "Elefantes y Jirafas",
-				"description": "Serie de publicaciones de cómics y narrativa gráfica. Como parte del Colectivo 4mesas. Ganador de la Beca para proyectos editoriales independientes en artes plásticas y visuales, Idartes, 2023.",
-				"featured": true
-			},
-			{
-				"period": "2022",
-				"title": "Pandora. Antología de cómics y narrativa gráfica",
-				"description": "Historias de ciencia ficción. Como parte del colectivo 4mesas. Ganadora de la Beca para proyectos editoriales independientes, Idartes 2021.",
-				"featured": true
-			},
-			{
-				"period": "2019",
-				"title": "Antología de Narrativa Gráfica 4 Mesas",
-				"description": "Como parte del Colectivo 4mesas.",
-				"featured": true
-			},
-			{
-				"period": "2014–2016",
-				"title": "El Parcero",
-				"description": "Co-edición y co-dirección del portal web de crítica cultural.",
-				"featured": false
-			}
-		],
-		"software": [
-			{
-				"period": "",
-				"title": "Aventura",
-				"description": "Librería para JavaScript para la creación de literatura electrónica, historias hipertextuales y videojuegos basados en texto.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Serie Mini",
-				"description": "Sistema para la creación de colecciones culturales digitales en el contexto de las humanidades digitales. Desarrollado en Svelte.",
-				"featured": false
-			},
-			{
-				"period": "",
-				"title": "iGrama",
-				"description": "Generador de imágenes que usa el sistema de gramáticas libres de contexto de la librería Aventura.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Bebop",
-				"description": "Software para la generación de bandas sonoras para videojuegos. A la venta en itch.io.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Ondas",
-				"description": "Serie de módulos inspirados en conceptos cibernéticos para la aplicación de síntesis modular VCV Rack.",
-				"featured": true
-			}
-		],
 		"awards": [
 			{
 				"period": "2025",
@@ -262,64 +204,6 @@
 				"title": "Junior Researcher",
 				"institution": "Mind, Language and Society Research Group. Colciencias and Universidad de Bogotá Jorge Tadeo Lozano",
 				"featured": false
-			}
-		],
-		"creative": [
-			{
-				"period": "2023, 2025",
-				"title": "Elefantes y Jirafas",
-				"description": "Comics and graphic narrative series. As part of Colectivo 4mesas. Winner of the grant for independent editorial projects in visual arts, Idartes, 2023.",
-				"featured": true
-			},
-			{
-				"period": "2022",
-				"title": "Pandora. Comics and Graphic Narrative Anthology",
-				"description": "Science fiction stories. As part of Colectivo 4mesas. Winner of the grant for independent editorial projects, Idartes 2021.",
-				"featured": true
-			},
-			{
-				"period": "2019",
-				"title": "4 Mesas Graphic Narrative Anthology",
-				"description": "As part of Colectivo 4mesas.",
-				"featured": true
-			},
-			{
-				"period": "2014–2016",
-				"title": "El Parcero",
-				"description": "Co-edition and co-direction of the cultural criticism website.",
-				"featured": false
-			}
-		],
-		"software": [
-			{
-				"period": "",
-				"title": "Aventura",
-				"description": "JavaScript library for electronic literature, hypertext stories and text-based games.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Serie Mini",
-				"description": "System for creating digital cultural collections in the digital humanities. Built with Svelte.",
-				"featured": false
-			},
-			{
-				"period": "",
-				"title": "iGrama",
-				"description": "Image generator using the context-free grammar system from the Aventura library.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Bebop",
-				"description": "Soundtrack generation software for video games. Sold on itch.io.",
-				"featured": true
-			},
-			{
-				"period": "",
-				"title": "Ondas",
-				"description": "Modules inspired by cybernetic concepts for the VCV Rack modular synthesis application.",
-				"featured": true
 			}
 		],
 		"awards": [

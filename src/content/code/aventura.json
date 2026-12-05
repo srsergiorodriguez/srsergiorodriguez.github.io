@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/code/aventura/aventura.gif",
 			"alt": "Aventura"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Aventura",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/code/aventura/aventura.gif",
 			"alt": "Aventura"
-		}
+		},
+		"cv": "short"
 	}
 }

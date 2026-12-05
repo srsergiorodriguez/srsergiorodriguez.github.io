@@ -42,6 +42,7 @@ const codeLocaleSchema = z.object({
 	year: z.number().int().min(1900).max(2100).optional(),
 	url: z.string().default(''),
 	repo: z.string().default(''),
+	cv: z.enum(['none', 'long', 'short']).default('none'),
 	media: mediaSchema.optional()
 });
 
@@ -57,6 +58,7 @@ const comicsLocaleSchema = z.object({
 	category: z.enum(['online', 'compilations', 'zines', 'collections', 'books']),
 	year: z.number().int().min(1900).max(2100),
 	url: z.string().default(''),
+	cv: z.enum(['none', 'long', 'short']).default('none'),
 	media: mediaSchema.optional()
 });
 
@@ -71,10 +73,11 @@ export const comicsEntrySchema = z.object({
 
 const musicLocaleSchema = z.object({
 	...baseFields,
-	category: z.enum(['software', 'modules', 'albums', 'videoclips', 'projects']),
+	category: z.enum(['software', 'modules', 'albums', 'songs', 'videoclips', 'projects']),
 	year: z.number().int().min(1900).max(2100).optional(),
 	url: z.string().default(''),
 	repo: z.string().default(''),
+	cv: z.enum(['none', 'long', 'short']).default('none'),
 	media: mediaSchema.optional()
 });
 
@@ -110,8 +113,6 @@ const cvLocaleSchema = z.object({
 	education: z.array(cvItemSchema),
 	teachingSummary: z.string(),
 	research: z.array(cvItemSchema),
-	creative: z.array(cvItemSchema),
-	software: z.array(cvItemSchema),
 	awards: z.array(cvItemSchema),
 	service: z.array(cvItemSchema)
 });

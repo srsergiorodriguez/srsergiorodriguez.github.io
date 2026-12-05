@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/code/ondas/ondas.jpg",
 			"alt": "Ondas"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Ondas",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/code/ondas/ondas.jpg",
 			"alt": "Ondas"
-		}
+		},
+		"cv": "short"
 	}
 }

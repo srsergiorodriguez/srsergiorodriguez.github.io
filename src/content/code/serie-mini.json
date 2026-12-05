@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/code/serie-mini/seriemini.png",
 			"alt": "Serie Mini"
-		}
+		},
+		"cv": "long"
 	},
 	"en": {
 		"title": "Serie Mini",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/code/serie-mini/seriemini.png",
 			"alt": "Serie Mini"
-		}
+		},
+		"cv": "long"
 	}
 }

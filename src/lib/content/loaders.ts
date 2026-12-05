@@ -14,10 +14,10 @@ import {
 	type ComicsLocale,
 	type MusicEntry,
 	type MusicLocale,
+	type CVItem,
 	type CV
 } from './schema';
 import cvRaw from '../../content/cv/cv.json';
-import siteRaw from '../../content/site/site.json';
 
 export type AcademicItem = AcademicLocale & { slug: string };
 export type CodeItem = CodeLocale & { slug: string };
@@ -30,6 +30,8 @@ export type CVView = {
 	contact: CV['es']['contact'];
 	content: CV['es'];
 	publications: AcademicItem[];
+	software: CVItem[];
+	creative: CVItem[];
 };
 
 type WithLocales<T> = { es: T; en?: Partial<T> };
@@ -119,13 +121,6 @@ const musicEntries = parseCollection<MusicLocale>(
 );
 
 const cv: CV = cvSchema.parse(cvRaw);
-const site = siteRaw as {
-	name: string;
-	email: string;
-	website: string;
-	github: string;
-};
-
 export function getAcademic(locale: Locale): AcademicItem[] {
 	return academicEntries
 		.map(({ slug, data }) => ({ ...localize(data, locale), slug }))
@@ -154,19 +149,34 @@ export function getComics(locale: Locale): ComicsItem[] {
 		);
 }
 
+function toCVItem(item: CodeItem | ComicsItem | MusicItem): CVItem {
+	return {
+		period: item.year ? String(item.year) : '',
+		title: item.title,
+		description: item.summary,
+		featured: item.cv === 'short'
+	};
+}
+
 export function getCV(locale: Locale): CVView {
-	const academic = getAcademic(locale);
-	const publications = academic;
+	const publications = getAcademic(locale);
+	const software = getCode(locale)
+		.filter((item) => item.cv !== 'none')
+		.map(toCVItem);
+	const creative = [
+		...getComics(locale).filter((item) => item.cv !== 'none'),
+		...getMusic(locale).filter(
+			(item) => ['albums', 'songs', 'projects'].includes(item.category) && item.cv !== 'none'
+		)
+	].map(toCVItem);
 
 	const content = cv[locale];
 	return {
 		updated: content.updated,
 		contact: content.contact,
 		content,
-		publications
+		publications,
+		software,
+		creative
 	};
-}
-
-export function getSite() {
-	return site;
 }

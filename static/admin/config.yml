@@ -93,8 +93,17 @@ collections:
           - { label: Videogames, value: videogames }
           - { label: Electronic literature, value: elit }
       - { name: year, label: Year, widget: number, i18n: sync, required: false, step: 1 }
+      - name: cv
+        label: CV inclusion
+        widget: select
+        i18n: sync
+        required: false
+        default: none
+        options:
+          - { label: Not in CV, value: none }
+          - { label: Long CV, value: long }
+          - { label: Short CV (featured), value: short }
       - { name: url, label: Project URL, widget: string, i18n: sync, required: false }
-      - { name: repo, label: Repository URL, widget: string, i18n: sync, required: false }
       - name: media
         label: Media
         widget: object
@@ -105,15 +114,7 @@ collections:
           - { name: alt, label: Alt text, widget: string, required: false }
           - { name: width, label: Width, widget: number, required: false }
           - { name: height, label: Height, widget: number, required: false }
-      - name: topics
-        label: Topics
-        widget: list
-        i18n: sync
-        required: false
-        field: { name: topic, label: Topic, widget: string }
-      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
       - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
-
   - name: comics
     label: Comics
     label_singular: Comic
@@ -139,6 +140,16 @@ collections:
           - { label: Collections, value: collections }
           - { label: Books, value: books }
       - { name: year, label: Year, widget: number, i18n: sync, step: 1, min: 1900, max: 2100 }
+      - name: cv
+        label: CV inclusion
+        widget: select
+        i18n: sync
+        required: false
+        default: none
+        options:
+          - { label: Not in CV, value: none }
+          - { label: Long CV, value: long }
+          - { label: Short CV (featured), value: short }
       - { name: url, label: URL, widget: string, i18n: sync, required: false }
       - name: media
         label: Media
@@ -150,15 +161,7 @@ collections:
           - { name: alt, label: Alt text, widget: string, required: false }
           - { name: width, label: Width, widget: number, required: false }
           - { name: height, label: Height, widget: number, required: false }
-      - name: topics
-        label: Topics
-        widget: list
-        i18n: sync
-        required: false
-        field: { name: topic, label: Topic, widget: string }
-      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
       - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
-
   - name: music
     label: Music
     label_singular: Music item
@@ -181,11 +184,21 @@ collections:
           - { label: Software, value: software }
           - { label: Modules, value: modules }
           - { label: Albums, value: albums }
+          - { label: Songs, value: songs }
           - { label: Videoclips, value: videoclips }
           - { label: Musical projects, value: projects }
       - { name: year, label: Year, widget: number, i18n: sync, required: false, step: 1 }
+      - name: cv
+        label: CV inclusion
+        widget: select
+        i18n: sync
+        required: false
+        default: none
+        options:
+          - { label: Not in CV, value: none }
+          - { label: Long CV, value: long }
+          - { label: Short CV (featured), value: short }
       - { name: url, label: URL, widget: string, i18n: sync, required: false }
-      - { name: repo, label: Repository URL, widget: string, i18n: sync, required: false }
       - name: media
         label: Media
         widget: object
@@ -196,15 +209,7 @@ collections:
           - { name: alt, label: Alt text, widget: string, required: false }
           - { name: width, label: Width, widget: number, required: false }
           - { name: height, label: Height, widget: number, required: false }
-      - name: topics
-        label: Topics
-        widget: list
-        i18n: sync
-        required: false
-        field: { name: topic, label: Topic, widget: string }
-      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
       - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
-
   - name: cv
     label: CV
     i18n: true
@@ -265,16 +270,6 @@ collections:
             widget: list
             i18n: true
             fields: *cv_item_fields
-          - name: creative
-            label: Creative work
-            widget: list
-            i18n: true
-            fields: *cv_item_fields
-          - name: software
-            label: Software
-            widget: list
-            i18n: true
-            fields: *cv_item_fields
           - name: awards
             label: Awards
             widget: list
@@ -285,15 +280,3 @@ collections:
             widget: list
             i18n: true
             fields: *cv_item_fields
-
-  - name: site
-    label: Site
-    files:
-      - name: site
-        label: Site settings
-        file: src/content/site/site.json
-        fields:
-          - { name: name, label: Name, widget: string }
-          - { name: email, label: Email, widget: string }
-          - { name: website, label: Website, widget: string }
-          - { name: github, label: GitHub, widget: string }

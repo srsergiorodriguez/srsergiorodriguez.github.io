@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/comics/antologia-de-narrativa-grafica-4-mesas/antologia1.jpg",
 			"alt": "Antología de Narrativa Gráfica 4 Mesas"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Antología de Narrativa Gráfica 4 Mesas",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/comics/antologia-de-narrativa-grafica-4-mesas/antologia1.jpg",
 			"alt": "Antología de Narrativa Gráfica 4 Mesas"
-		}
+		},
+		"cv": "short"
 	}
 }

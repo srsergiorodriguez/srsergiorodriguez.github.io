@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/code/bebop/bebop.gif",
 			"alt": "Bebop"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Bebop",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/code/bebop/bebop.gif",
 			"alt": "Bebop"
-		}
+		},
+		"cv": "short"
 	}
 }

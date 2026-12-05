@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/comics/pandora-antologia-de-narrativa-grafica-4-mesas/pandora.jpg",
 			"alt": "Pandora. Antología de Narrativa Gráfica 4 Mesas"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Pandora. Antología de Narrativa Gráfica 4 Mesas",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/comics/pandora-antologia-de-narrativa-grafica-4-mesas/pandora.jpg",
 			"alt": "Pandora. Antología de Narrativa Gráfica 4 Mesas"
-		}
+		},
+		"cv": "short"
 	}
 }

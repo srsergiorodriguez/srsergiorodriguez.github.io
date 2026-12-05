@@ -129,13 +129,13 @@
 	</section>
 
 	{@render listSection(
-		t(lang, isShort ? 'cv.section.creativeRecent' : 'cv.section.creative'),
-		pick(cv.content.creative),
+		t(lang, isShort ? 'cv.section.creativeShort' : 'cv.section.creative'),
+		pick(cv.creative),
 		'creative'
 	)}
 	{@render listSection(
-		t(lang, isShort ? 'cv.section.softwareRecent' : 'cv.section.software'),
-		pick(cv.content.software),
+		t(lang, isShort ? 'cv.section.softwareShort' : 'cv.section.software'),
+		pick(cv.software),
 		'software'
 	)}
 
@@ -147,12 +147,12 @@
 	</section>
 
 	{@render listSection(
-		t(lang, isShort ? 'cv.section.awardsRecent' : 'cv.section.awards'),
+		t(lang, isShort ? 'cv.section.awardsShort' : 'cv.section.awards'),
 		pick(cv.content.awards),
 		'awards'
 	)}
 	{@render listSection(
-		t(lang, isShort ? 'cv.section.serviceRecent' : 'cv.section.service'),
+		t(lang, isShort ? 'cv.section.serviceShort' : 'cv.section.service'),
 		pick(cv.content.service)
 	)}
 </article>

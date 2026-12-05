@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/code/igrama/igrama.gif",
 			"alt": "igrama"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "igrama",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/code/igrama/igrama.gif",
 			"alt": "igrama"
-		}
+		},
+		"cv": "short"
 	}
 }

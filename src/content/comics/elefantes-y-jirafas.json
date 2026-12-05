@@ -11,7 +11,8 @@
 		"media": {
 			"src": "/media/comics/elefantes-y-jirafas/eyj.jpg",
 			"alt": "Elefantes y Jirafas"
-		}
+		},
+		"cv": "short"
 	},
 	"en": {
 		"title": "Elefantes y Jirafas",
@@ -25,6 +26,7 @@
 		"media": {
 			"src": "/media/comics/elefantes-y-jirafas/eyj.jpg",
 			"alt": "Elefantes y Jirafas"
-		}
+		},
+		"cv": "short"
 	}
 }
