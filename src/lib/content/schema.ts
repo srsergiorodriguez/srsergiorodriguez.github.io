@@ -1,17 +1,37 @@
 import { z } from 'zod';
 
+const optionalInt = z.preprocess(
+	(value) => (value === null || value === '' ? undefined : value),
+	z.number().int().optional()
+);
+const optionalPositiveInt = z.preprocess(
+	(value) => (value === null || value === '' ? undefined : value),
+	z.number().int().positive().optional()
+);
+const optionalMedia = z.preprocess(
+	(value) => (value === null ? undefined : value),
+	z
+		.object({
+			src: z.string().min(1),
+			alt: z.string().default(''),
+			width: optionalPositiveInt,
+			height: optionalPositiveInt
+		})
+		.optional()
+);
+
 const mediaSchema = z.object({
 	src: z.string().min(1),
 	alt: z.string().default(''),
-	width: z.number().int().positive().optional(),
-	height: z.number().int().positive().optional()
+	width: optionalPositiveInt,
+	height: optionalPositiveInt
 });
 
 const baseFields = {
 	title: z.string().min(1),
 	summary: z.string().default(''),
 	topics: z.array(z.string()).default([]),
-	order: z.number().int().optional(),
+	order: optionalInt,
 	featured: z.boolean().default(false)
 };
 
@@ -39,11 +59,14 @@ export const academicEntrySchema = z.object({
 const codeLocaleSchema = z.object({
 	...baseFields,
 	category: z.enum(['software', 'collections', 'explorables', 'videogames', 'elit']),
-	year: z.number().int().min(1900).max(2100).optional(),
+	year: z.preprocess(
+		(value) => (value === null || value === '' ? undefined : value),
+		z.number().int().min(1900).max(2100).optional()
+	),
 	url: z.string().default(''),
 	repo: z.string().default(''),
 	cv: z.enum(['none', 'long', 'short']).default('none'),
-	media: mediaSchema.optional()
+	media: optionalMedia
 });
 
 const codeTranslationSchema = codeLocaleSchema.partial().extend({ title: z.string().optional() });
@@ -59,7 +82,7 @@ const comicsLocaleSchema = z.object({
 	year: z.number().int().min(1900).max(2100),
 	url: z.string().default(''),
 	cv: z.enum(['none', 'long', 'short']).default('none'),
-	media: mediaSchema.optional()
+	media: optionalMedia
 });
 
 const comicsTranslationSchema = comicsLocaleSchema
@@ -74,11 +97,14 @@ export const comicsEntrySchema = z.object({
 const musicLocaleSchema = z.object({
 	...baseFields,
 	category: z.enum(['software', 'modules', 'albums', 'songs', 'videoclips', 'projects']),
-	year: z.number().int().min(1900).max(2100).optional(),
+	year: z.preprocess(
+		(value) => (value === null || value === '' ? undefined : value),
+		z.number().int().min(1900).max(2100).optional()
+	),
 	url: z.string().default(''),
 	repo: z.string().default(''),
 	cv: z.enum(['none', 'long', 'short']).default('none'),
-	media: mediaSchema.optional()
+	media: optionalMedia
 });
 
 const musicTranslationSchema = musicLocaleSchema.partial().extend({ title: z.string().optional() });
