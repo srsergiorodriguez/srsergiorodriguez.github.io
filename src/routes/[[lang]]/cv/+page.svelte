@@ -8,7 +8,7 @@
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
-	let form = $state<CVForm>('long');
+	let form = $state<CVForm>('short');
 
 	const pdfHref = $derived(`/cv/cv-${data.lang}-${form}.pdf`);
 	const printHref = $derived(localeHref(data.lang, `/cv/print/${form}`));
