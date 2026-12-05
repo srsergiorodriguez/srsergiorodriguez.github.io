@@ -146,6 +146,7 @@
 	</g>
 	<g id="headphones" class="accessory accessory--headphones" class:is-active={facet === 'music'}>
 		<path d="M 274 753 A 696.4 696.4 0 0 1 1651 753" />
+		<path d="M 211 743.6 A 760 760 0 0 1 1713.9 743.6" />
 	</g>
 </svg>
 
