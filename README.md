@@ -35,7 +35,8 @@ npm run build:all  # build + cv:pdf, the CI path
   choose “Work with Local Repository”, then select the repo root.
 - Media lives in `static/media/`; public paths start with `/media/`.
 - The CMS uses the GitHub backend with a personal access token; no OAuth worker.
-- The CV is data-first: `src/content/cv/cv.json` renders `/cv` and `/cv/print`.
+- The CV is data-first: `src/content/cv/cv.json` renders short/long `/cv` views and
+  `/cv/print/{short,long}`.
 
 ## Deploy
 

@@ -53,23 +53,23 @@ async function launchBrowser() {
 const browser = await launchBrowser();
 await mkdir(join(root, 'cv'), { recursive: true });
 
-for (const [locale, path] of [
-	['es', '/cv/print'],
-	['en', '/en/cv/print']
-]) {
-	const page = await browser.newPage();
-	await page.goto(`http://127.0.0.1:${port}${path}`, { waitUntil: 'networkidle' });
-	await page.evaluate(() => document.fonts.ready);
-	await page.emulateMedia({ media: 'print' });
-	await page.pdf({
-		path: join(root, 'cv', `cv-${locale}.pdf`),
-		format: 'Letter',
-		printBackground: true,
-		preferCSSPageSize: true,
-		displayHeaderFooter: false
-	});
-	await page.close();
-	console.log(`wrote build/cv/cv-${locale}.pdf`);
+for (const locale of ['es', 'en']) {
+	for (const form of ['short', 'long']) {
+		const path = `${locale === 'en' ? '/en' : ''}/cv/print/${form}`;
+		const page = await browser.newPage();
+		await page.goto(`http://127.0.0.1:${port}${path}`, { waitUntil: 'networkidle' });
+		await page.evaluate(() => document.fonts.ready);
+		await page.emulateMedia({ media: 'print' });
+		await page.pdf({
+			path: join(root, 'cv', `cv-${locale}-${form}.pdf`),
+			format: 'Letter',
+			printBackground: true,
+			preferCSSPageSize: true,
+			displayHeaderFooter: false
+		});
+		await page.close();
+		console.log(`wrote build/cv/cv-${locale}-${form}.pdf`);
+	}
 }
 
 await browser.close();

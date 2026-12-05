@@ -63,7 +63,7 @@ Budget: 120 lines, 100 chars/line.
 
 ## Phase 5 — CV, PDF, SEO, cleanup (3–4 days) — implemented except cleanup
 
-- Migrate CV to `cv.json`; build `/cv` and `/cv/print`; generate both PDFs in CI.
+- Migrate CV to `cv.json`; build short/long `/cv` and print routes; generate four PDFs in CI.
 - Add titles, descriptions, OG, sitemap, robots; self-host fonts; optimize media.
 - Delete old components, `stores/`, CSVs, hand-made PDFs and generated `docs/`.
 - Update AGENTS/docs to match the shipped code.

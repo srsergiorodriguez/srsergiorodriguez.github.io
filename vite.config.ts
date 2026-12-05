@@ -25,13 +25,17 @@ export default defineConfig({
 					'/music',
 					'/cv',
 					'/cv/print',
+					'/cv/print/short',
+					'/cv/print/long',
 					'/en',
 					'/en/academic',
 					'/en/code',
 					'/en/comics',
 					'/en/music',
 					'/en/cv',
-					'/en/cv/print'
+					'/en/cv/print',
+					'/en/cv/print/short',
+					'/en/cv/print/long'
 				]
 			}
 		})

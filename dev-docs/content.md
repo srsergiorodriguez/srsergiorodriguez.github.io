@@ -20,7 +20,7 @@ static/media/<collection>/<slug>/<file>
 | `code` | title, category, year, summary, url, repo, media, topics | `/code` |
 | `comics` | title, category, year, summary, url, media | `/comics` |
 | `music` | title, category, year, summary, url, repo, media | `/music` |
-| `cv` | basics, education, positions, teaching, talks, awards, service | `/cv`, `/cv/print` |
+| `cv` | education, research, outputs, teaching, awards, service | `/cv` |
 | `site` | nav labels, intros, social links, SEO defaults | shell, metadata |
 
 `type`, `category` and `language` are closed enums; `topics` is a list of normalized
@@ -86,17 +86,17 @@ duplicate `portfolio` translation key, and add alt text.
 ## CV data and PDF
 
 ```text
-cv.json -> /cv (HTML) -> /cv/print (Letter print CSS) -> Playwright -> build/cv/cv-{es,en}.pdf
+cv.json -> /cv (short/long) -> /cv/print/[form] (Letter CSS) -> Playwright ->
+build/cv/cv-{es,en}-{short,long}.pdf
 ```
 
-- `cv.json`: `headline`, `contact`, `updated`, `education[]`, `teaching[]`, `publications[]`
-  (relations to `academic` or embedded snapshots), `talks[]`, `awards[]`, `service[]`,
-  `skills[]`, `languages[]`.
-- `/cv` renders the same data as the PDF, so mobile users never get a PDF viewer.
-  `/cv/print` is print-only: US Letter, 0.55 in margins, no grid, page breaks, visible links,
-  `document.title` as PDF title.
-- `scripts/build-cv.mjs` serves `build/`, launches Chromium, waits for
-  `document.fonts.ready`, prints both locales to stable filenames.
+- `cv.json`: `headline`, `contact`, `updated`, `education[]`, `research[]`,
+  `teachingSummary`, `publications[]`, `creative[]`, `software[]`, `awards[]`, `service[]`.
+- Each CV item has `featured`; the short form shows featured outputs and all education
+  and research. The long form shows everything.
+- `/cv` renders the selected form as HTML; `/cv/print/{short,long}` is print-only:
+  US Letter, 0.55 in margins, no grid, page breaks, visible links, PDF title.
+- `scripts/build-cv.mjs` serves `build/`, waits for fonts and prints both forms/locales.
 - `npm run build:all` runs `build` then `cv:pdf`; CI installs Chromium and uploads
   `build/`. PDFs are generated, never committed. Fallback: “Print” calls `window.print()`;
   hide the PDF link if missing. If print quality falls short, evaluate Typst.

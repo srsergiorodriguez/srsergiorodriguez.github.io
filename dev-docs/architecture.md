@@ -17,7 +17,7 @@ src/lib/i18n/     locales.ts, dictionaries/{es,en}.ts, t(), formatDate()
 src/lib/content/  schema.ts, loaders.ts, query.ts
 src/lib/visual/   GridBackground, patterns.ts, Portrait2D, facet.svelte.ts
 src/lib/skins/    registry.ts, ambient.ts
-src/routes/       [[lang]]/+layout.svelte, [[lang]]/..., [[lang]]/cv/print
+src/routes/       [[lang]]/+layout.svelte, [[lang]]/..., [[lang]]/cv/print/[form]
 static/admin/     Sveltia index.html + config.yml
 ```
 
@@ -37,7 +37,7 @@ type Section = { id: SectionId; path: string;
 - Active section comes from the route, not a hover store.
 - The portrait is a shell-level slot. On the home nav, hover/focus previews a facet;
   on section pages the route is the base; hover/focus still previews. Not a page module.
-- `/cv` renders CV data; `/cv/print` is print-only; unknown routes render a 404 page.
+- `/cv` renders short/long CV data; `/cv/print/{short,long}` is print-only; 404s otherwise.
 
 ## i18n
 

@@ -1,28 +1,27 @@
 <script lang="ts">
 	import { t, formatDate } from '../i18n/index';
 	import type { Locale } from '../i18n/locales';
-	import type { CVItem, CVGroup } from '../content/schema';
+	import type { CVForm, CVItem } from '../content/schema';
 	import type { CVView as CVData, AcademicItem } from '../content/loaders';
 
 	type Props = {
 		lang: Locale;
 		cv: CVData;
+		form?: CVForm;
 		variant?: 'screen' | 'print';
 	};
 
-	let { lang, cv, variant = 'screen' }: Props = $props();
+	let { lang, cv, form = 'long', variant = 'screen' }: Props = $props();
 
-	const earlySections = $derived([
-		{ id: 'education', label: t(lang, 'cv.section.education'), items: cv.content.education },
-		{ id: 'training', label: t(lang, 'cv.section.training'), items: cv.content.training }
-	]);
+	const isShort = $derived(form === 'short');
 
-	const lateSections = $derived([
-		{ id: 'creative', label: t(lang, 'cv.section.creative'), items: cv.content.creative },
-		{ id: 'software', label: t(lang, 'cv.section.software'), items: cv.content.software },
-		{ id: 'awards', label: t(lang, 'cv.section.awards'), items: cv.content.awards },
-		{ id: 'service', label: t(lang, 'cv.section.service'), items: cv.content.service }
-	]);
+	function pick(items: CVItem[]): CVItem[] {
+		return isShort ? items.filter((item) => item.featured) : items;
+	}
+
+	const publications = $derived(
+		isShort ? cv.publications.filter((publication) => publication.featured) : cv.publications
+	);
 </script>
 
 {#snippet cvItem(item: CVItem)}
@@ -64,8 +63,8 @@
 	</li>
 {/snippet}
 
-{#snippet listSection(title: string, items: CVItem[])}
-	<section class="cv-section">
+{#snippet listSection(title: string, items: CVItem[], kind = '')}
+	<section class="cv-section" class:cv-section--software={kind === 'software'}>
 		<h2 class="cv-section__title">{title}</h2>
 		<div class="cv-section__body">
 			<ul class="cv-items">
@@ -77,18 +76,7 @@
 	</section>
 {/snippet}
 
-{#snippet teachingGroup(group: CVGroup)}
-	<div class="cv-group">
-		<h3 class="cv-group__title">{group.label}</h3>
-		<ul class="cv-items">
-			{#each group.items as item, index (index)}
-				{@render cvItem(item)}
-			{/each}
-		</ul>
-	</div>
-{/snippet}
-
-<article class="cv cv--{variant}">
+<article class="cv cv--{variant}" class:cv--short={isShort}>
 	<header class="cv__head">
 		<div class="cv__identity">
 			<p class="cv__headline">{cv.content.headline}</p>
@@ -112,35 +100,32 @@
 		</div>
 	</header>
 
-	{#each earlySections as section (section.id)}
-		{@render listSection(section.label, section.items)}
-	{/each}
-
-	<section class="cv-section">
-		<h2 class="cv-section__title">{t(lang, 'cv.section.teaching')}</h2>
-		<div class="cv-section__body">
-			{#each cv.content.teaching as group, index (index)}
-				{@render teachingGroup(group)}
-			{/each}
-		</div>
-	</section>
-
+	{@render listSection(t(lang, 'cv.section.education'), cv.content.education)}
 	{@render listSection(t(lang, 'cv.section.research'), cv.content.research)}
 
 	<section class="cv-section">
 		<h2 class="cv-section__title">{t(lang, 'cv.section.publications')}</h2>
 		<div class="cv-section__body">
 			<ul class="cv-items">
-				{#each cv.publications as publication (publication.slug)}
+				{#each publications as publication (publication.slug)}
 					{@render publicationItem(publication)}
 				{/each}
 			</ul>
 		</div>
 	</section>
 
-	{#each lateSections as section (section.id)}
-		{@render listSection(section.label, section.items)}
-	{/each}
+	{@render listSection(t(lang, 'cv.section.creative'), pick(cv.content.creative))}
+	{@render listSection(t(lang, 'cv.section.software'), pick(cv.content.software), 'software')}
+
+	<section class="cv-section">
+		<h2 class="cv-section__title">{t(lang, 'cv.section.teaching')}</h2>
+		<div class="cv-section__body">
+			<p class="cv-section__summary">{cv.content.teachingSummary}</p>
+		</div>
+	</section>
+
+	{@render listSection(t(lang, 'cv.section.awards'), pick(cv.content.awards))}
+	{@render listSection(t(lang, 'cv.section.service'), pick(cv.content.service))}
 </article>
 
 <style>
@@ -213,12 +198,28 @@
 		letter-spacing: var(--tracking-label);
 		line-height: 1.4;
 		text-transform: uppercase;
+		break-after: avoid;
 	}
 
 	.cv-section__body {
 		display: grid;
 		gap: var(--space-5);
 		min-width: 0;
+	}
+
+	.cv-section__summary {
+		margin: 0;
+		max-width: var(--measure);
+		font-size: var(--text-base);
+		line-height: 1.6;
+	}
+
+	.cv--short {
+		gap: var(--space-4);
+	}
+
+	.cv--short .cv-section {
+		padding-block: var(--space-4);
 	}
 
 	.cv-items {
@@ -272,23 +273,23 @@
 		overflow-wrap: anywhere;
 	}
 
-	.cv-group {
-		display: grid;
-		gap: var(--space-3);
-	}
-
-	.cv-group__title {
-		margin: 0;
-		font-family: var(--font-display);
-		font-size: var(--text-base);
-		font-weight: 700;
-	}
-
 	.cv--print {
 		max-width: none;
 		gap: 0;
 		font-size: 9pt;
 		line-height: 1.35;
+		orphans: 3;
+		widows: 3;
+	}
+
+	.cv--print.cv--short {
+		font-size: 8.8pt;
+	}
+
+	.cv--print .cv-section__summary {
+		font-size: 8.5pt;
+		line-height: 1.4;
+		break-inside: avoid;
 	}
 
 	.cv--print .cv__head {
@@ -323,6 +324,10 @@
 		padding-block: 0.12in;
 		border-bottom: 0.5pt solid var(--color-print-rule);
 		break-inside: auto;
+	}
+
+	.cv--print .cv-section__title {
+		break-after: avoid;
 	}
 
 	.cv--print .cv-section__title {
@@ -364,14 +369,6 @@
 		margin-top: 0.02in;
 	}
 
-	.cv--print .cv-group {
-		gap: 0.08in;
-	}
-
-	.cv--print .cv-group__title {
-		font-size: 9pt;
-	}
-
 	.cv--print a {
 		text-decoration: none;
 		color: var(--color-print-ink);
@@ -379,6 +376,12 @@
 
 	.cv--print .cv-item__doi a {
 		text-decoration: underline;
+	}
+
+	@media print {
+		.cv--print .cv-section--software {
+			break-before: page;
+		}
 	}
 
 	@media (max-width: 48rem) {

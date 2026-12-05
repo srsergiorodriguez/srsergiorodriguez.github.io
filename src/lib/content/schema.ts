@@ -91,12 +91,8 @@ const cvItemSchema = z.object({
 	institution: z.string().optional(),
 	program: z.string().optional(),
 	description: z.string().optional(),
-	location: z.string().optional()
-});
-
-const cvGroupSchema = z.object({
-	label: z.string(),
-	items: z.array(cvItemSchema)
+	location: z.string().optional(),
+	featured: z.boolean().default(false)
 });
 
 const contactSchema = z.object({
@@ -112,8 +108,7 @@ const cvLocaleSchema = z.object({
 	updated: z.string(),
 	contact: contactSchema,
 	education: z.array(cvItemSchema),
-	training: z.array(cvItemSchema),
-	teaching: z.array(cvGroupSchema),
+	teachingSummary: z.string(),
 	research: z.array(cvItemSchema),
 	publications: z.array(z.string()),
 	creative: z.array(cvItemSchema),
@@ -137,5 +132,5 @@ export type MusicEntry = z.infer<typeof musicEntrySchema>;
 export type MusicLocale = z.infer<typeof musicLocaleSchema>;
 export type CV = z.infer<typeof cvSchema>;
 export type CVItem = z.infer<typeof cvItemSchema>;
-export type CVGroup = z.infer<typeof cvGroupSchema>;
+export type CVForm = 'short' | 'long';
 export type Media = z.infer<typeof mediaSchema>;

@@ -248,22 +248,18 @@ collections:
               - { name: program, label: Program, widget: string, i18n: true, required: false }
               - { name: description, label: Description, widget: text, i18n: true, required: false }
               - { name: location, label: Location, widget: string, i18n: true, required: false }
-          - name: training
-            label: Training
-            widget: list
+              - {
+                  name: featured,
+                  label: Include in short CV,
+                  widget: boolean,
+                  i18n: sync,
+                  required: false
+                }
+          - name: teachingSummary
+            label: Teaching summary
+            widget: text
             i18n: true
-            fields: *cv_item_fields
-          - name: teaching
-            label: Teaching
-            widget: list
-            i18n: true
-            fields:
-              - { name: label, label: Level, widget: string, i18n: true }
-              - name: items
-                label: Courses
-                widget: list
-                i18n: true
-                fields: *cv_item_fields
+            required: [es]
           - name: research
             label: Research
             widget: list
@@ -275,7 +271,7 @@ collections:
             i18n: sync
             field: { name: slug, label: Academic entry slug, widget: string }
           - name: creative
-            label: Creative publications
+            label: Creative work
             widget: list
             i18n: true
             fields: *cv_item_fields

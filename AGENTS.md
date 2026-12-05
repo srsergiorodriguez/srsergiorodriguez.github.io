@@ -31,7 +31,7 @@ npm run check      # svelte-check + CMS config
 npm run lint       # Prettier --check
 npm run build      # static output in build/
 npm run preview    # preview build
-npm run cv:pdf     # write build/cv/cv-{es,en}.pdf
+npm run cv:pdf     # write build/cv/cv-{es,en}-{short,long}.pdf
 npm run build:all  # build + cv:pdf
 ```
 
@@ -69,7 +69,7 @@ src/lib/skins/    registry.ts, ambient.ts (3D groundwork)
 src/lib/seo/      Seo.svelte
 src/lib/site/     sections.ts, site.ts
 src/content/      academic/, code/, comics/, music/, cv/cv.json, site/site.json
-src/routes/       [[lang]]/..., [[lang]]/cv/print/+page@.svelte
+src/routes/       [[lang]]/..., [[lang]]/cv/print/[form]/+page@.svelte
 static/admin/     Sveltia index.html + config.yml
 static/media/     CMS media, one folder per entry
 scripts/          build-cv.mjs, validate-cms.mjs
