@@ -1,29 +1,40 @@
 {
-	"es": {
-		"title": "Biteratura en español: posibilidades literarias generativas e interactivas para archivos digitales dinámicos",
-		"year": 2025,
-		"type": "chapter",
-		"venue": "¡Hola, mundo! Humanidades Digitales en América Latina",
-		"language": "es",
-		"doi": "http://doi.org/10.51573/Andes.9789587987362.9789587987379.9789587987867",
-		"url": "",
-		"authors": [],
-		"topics": ["humanidades digitales", "investigación creación", "arte y diseño"],
-		"notes": "Con Juan Álvarez Umbarila. M. J. Afanador Llach, G. del Rio Riande, E. Priani Siasó. Ediciones Uniandes.",
-		"featured": true,
-		"order": 2
-	},
-	"en": {
-		"year": 2025,
-		"type": "chapter",
-		"venue": "¡Hola, mundo! Humanidades Digitales en América Latina",
-		"language": "es",
-		"doi": "http://doi.org/10.51573/Andes.9789587987362.9789587987379.9789587987867",
-		"url": "",
-		"authors": [],
-		"topics": ["humanidades digitales", "investigación creación", "arte y diseño"],
-		"notes": "Con Juan Álvarez Umbarila. M. J. Afanador Llach, G. del Rio Riande, E. Priani Siasó. Ediciones Uniandes.",
-		"featured": true,
-		"order": 2
-	}
+  "es": {
+    "title": "Biteratura en español: posibilidades literarias generativas e interactivas para archivos digitales dinámicos",
+    "summary": "",
+    "year": 2025,
+    "type": "chapter",
+    "venue": "¡Hola, mundo! Humanidades Digitales en América Latina",
+    "language": "es",
+    "doi": "http://doi.org/10.51573/Andes.9789587987362.9789587987379.9789587987867",
+    "url": "",
+    "authors": [],
+    "topics": [
+      "humanidades digitales",
+      "investigación creación",
+      "arte y diseño"
+    ],
+    "notes": "Con Juan Álvarez Umbarila. M. J. Afanador Llach, G. del Rio Riande, E. Priani Siasó (Eds.). Ediciones Uniandes.",
+    "featured": true,
+    "order": 2
+  },
+  "en": {
+    "title": "",
+    "summary": "",
+    "year": 2025,
+    "type": "chapter",
+    "venue": "¡Hola, mundo! Humanidades Digitales en América Latina",
+    "language": "es",
+    "doi": "http://doi.org/10.51573/Andes.9789587987362.9789587987379.9789587987867",
+    "url": "",
+    "authors": [],
+    "topics": [
+      "humanidades digitales",
+      "investigación creación",
+      "arte y diseño"
+    ],
+    "notes": "Con Juan Álvarez Umbarila. M. J. Afanador Llach, G. del Rio Riande, E. Priani Siasó (Eds.). Ediciones Uniandes.",
+    "featured": true,
+    "order": 2
+  }
 }
