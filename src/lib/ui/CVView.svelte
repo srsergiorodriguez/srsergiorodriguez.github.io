@@ -110,10 +110,15 @@
 	</header>
 
 	{@render listSection(t(lang, 'cv.section.education'), cv.content.education)}
-	{@render listSection(t(lang, 'cv.section.research'), pick(cv.content.research))}
+	{@render listSection(
+		t(lang, isShort ? 'cv.section.researchShort' : 'cv.section.research'),
+		pick(cv.content.research)
+	)}
 
 	<section class="cv-section">
-		<h2 class="cv-section__title">{t(lang, 'cv.section.publications')}</h2>
+		<h2 class="cv-section__title">
+			{t(lang, isShort ? 'cv.section.publicationsRecent' : 'cv.section.publications')}
+		</h2>
 		<div class="cv-section__body">
 			<ul class="cv-items">
 				{#each publications as publication (publication.slug)}
@@ -123,8 +128,16 @@
 		</div>
 	</section>
 
-	{@render listSection(t(lang, 'cv.section.creative'), pick(cv.content.creative), 'creative')}
-	{@render listSection(t(lang, 'cv.section.software'), pick(cv.content.software), 'software')}
+	{@render listSection(
+		t(lang, isShort ? 'cv.section.creativeRecent' : 'cv.section.creative'),
+		pick(cv.content.creative),
+		'creative'
+	)}
+	{@render listSection(
+		t(lang, isShort ? 'cv.section.softwareRecent' : 'cv.section.software'),
+		pick(cv.content.software),
+		'software'
+	)}
 
 	<section class="cv-section cv-section--teaching">
 		<h2 class="cv-section__title">{t(lang, 'cv.section.teaching')}</h2>
@@ -133,8 +146,15 @@
 		</div>
 	</section>
 
-	{@render listSection(t(lang, 'cv.section.awards'), pick(cv.content.awards), 'awards')}
-	{@render listSection(t(lang, 'cv.section.service'), pick(cv.content.service))}
+	{@render listSection(
+		t(lang, isShort ? 'cv.section.awardsRecent' : 'cv.section.awards'),
+		pick(cv.content.awards),
+		'awards'
+	)}
+	{@render listSection(
+		t(lang, isShort ? 'cv.section.serviceRecent' : 'cv.section.service'),
+		pick(cv.content.service)
+	)}
 </article>
 
 <style>
