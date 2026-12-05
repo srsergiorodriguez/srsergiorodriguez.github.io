@@ -68,7 +68,11 @@
 {/snippet}
 
 {#snippet listSection(title: string, items: CVItem[], kind = '')}
-	<section class="cv-section" class:cv-section--software={kind === 'software'}>
+	<section
+		class="cv-section"
+		class:cv-section--creative={kind === 'creative'}
+		class:cv-section--software={kind === 'software'}
+	>
 		<h2 class="cv-section__title">{title}</h2>
 		<div class="cv-section__body">
 			<ul class="cv-items">
@@ -80,7 +84,7 @@
 	</section>
 {/snippet}
 
-<article class="cv cv--{variant}" class:cv--short={isShort}>
+<article class="cv cv--{variant}" class:cv--short={isShort} class:cv--long={!isShort}>
 	<header class="cv__head">
 		<div class="cv__identity">
 			<p class="cv__headline">{cv.content.headline}</p>
@@ -105,7 +109,7 @@
 	</header>
 
 	{@render listSection(t(lang, 'cv.section.education'), cv.content.education)}
-	{@render listSection(t(lang, 'cv.section.research'), cv.content.research)}
+	{@render listSection(t(lang, 'cv.section.research'), pick(cv.content.research))}
 
 	<section class="cv-section">
 		<h2 class="cv-section__title">{t(lang, 'cv.section.publications')}</h2>
@@ -118,10 +122,10 @@
 		</div>
 	</section>
 
-	{@render listSection(t(lang, 'cv.section.creative'), pick(cv.content.creative))}
+	{@render listSection(t(lang, 'cv.section.creative'), pick(cv.content.creative), 'creative')}
 	{@render listSection(t(lang, 'cv.section.software'), pick(cv.content.software), 'software')}
 
-	<section class="cv-section">
+	<section class="cv-section cv-section--teaching">
 		<h2 class="cv-section__title">{t(lang, 'cv.section.teaching')}</h2>
 		<div class="cv-section__body">
 			<p class="cv-section__summary">{cv.content.teachingSummary}</p>
@@ -383,8 +387,13 @@
 	}
 
 	@media print {
-		.cv--print .cv-section--software {
+		.cv--print.cv--short .cv-section--software {
 			break-before: page;
+		}
+
+		.cv--print.cv--long .cv-section--creative,
+		.cv--print.cv--long .cv-section--software {
+			break-inside: avoid;
 		}
 	}
 

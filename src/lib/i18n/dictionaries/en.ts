@@ -104,7 +104,7 @@ export const en: Dictionary = {
 	'cv.format': 'CV version',
 	'cv.section.education': 'Education',
 	'cv.section.teaching': 'Teaching',
-	'cv.section.research': 'Research',
+	'cv.section.research': 'Appointments',
 	'cv.section.publications': 'Publications',
 	'cv.section.creative': 'Creative work',
 	'cv.section.software': 'Software',

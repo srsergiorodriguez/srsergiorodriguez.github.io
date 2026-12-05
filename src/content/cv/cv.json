@@ -1,6 +1,6 @@
 {
 	"es": {
-		"headline": "Doctor en Comunicación, Lenguajes e Información",
+		"headline": "Coordinador, Maestría en Humanidades Digitales · Uniandes",
 		"updated": "2026-12-05",
 		"contact": {
 			"name": "Sergio Leonardo Rodríguez Gómez",
@@ -31,25 +31,53 @@
 		],
 		"research": [
 			{
+				"period": "2025–actualidad",
+				"title": "Coordinador, Maestría en Humanidades Digitales",
+				"institution": "Facultad de Artes y Humanidades. Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2025–actualidad",
+				"title": "Profesional Distinguido",
+				"institution": "Facultad de Artes y Humanidades. Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2017–2025",
+				"title": "Profesor de cátedra",
+				"institution": "Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2014–2020",
+				"title": "Profesor de cátedra",
+				"institution": "Universidad Jorge Tadeo Lozano",
+				"featured": true
+			},
+			{
 				"period": "2025",
 				"title": "Asistente postdoctoral",
-				"institution": "Facultad de Artes y Humanidades. Universidad de los Andes"
+				"institution": "Facultad de Artes y Humanidades. Universidad de los Andes",
+				"featured": false
 			},
 			{
 				"period": "2023",
 				"title": "Visiting Scholar (académico visitante)",
-				"institution": "iSchool (Escuela de Ciencias de la Información), Universidad de Illinois en Urbana-Champaign. Estados Unidos"
+				"institution": "iSchool (Escuela de Ciencias de la Información), Universidad de Illinois en Urbana-Champaign. Estados Unidos",
+				"featured": false
 			},
 			{
 				"period": "2020–2024",
 				"title": "Asistente de investigación",
 				"institution": "Pontificia Universidad Javeriana",
-				"description": "Proyecto Democracia en Colombia en época de discursos y noticias falsas: elecciones locales y regionales. A cargo del profesor Andrés Lombana Bermúdez."
+				"description": "Proyecto Democracia en Colombia en época de discursos y noticias falsas: elecciones locales y regionales. A cargo del profesor Andrés Lombana Bermúdez.",
+				"featured": false
 			},
 			{
 				"period": "2015",
 				"title": "Investigador junior",
-				"institution": "Grupo de investigación Mente, Lenguaje y Sociedad. Colciencias y Universidad de Bogotá Jorge Tadeo Lozano"
+				"institution": "Grupo de investigación Mente, Lenguaje y Sociedad. Colciencias y Universidad de Bogotá Jorge Tadeo Lozano",
+				"featured": false
 			}
 		],
 		"publications": [
@@ -174,7 +202,7 @@
 		"teachingSummary": "He enseñado semiótica, teoría y crítica del arte, escritura e investigación en artes y humanidades, introducción a las humanidades digitales y métodos de investigación, programación creativa y visualización de datos, en pregrado y posgrado en la Universidad de los Andes y la Universidad Jorge Tadeo Lozano."
 	},
 	"en": {
-		"headline": "Ph.D. in Communication, Languages and Information",
+		"headline": "Coordinator, Master’s in Digital Humanities · Uniandes",
 		"updated": "2026-12-05",
 		"contact": {
 			"name": "Sergio Leonardo Rodríguez Gómez",
@@ -205,25 +233,53 @@
 		],
 		"research": [
 			{
+				"period": "2025–present",
+				"title": "Coordinator, Master’s in Digital Humanities",
+				"institution": "Faculty of Arts and Humanities. Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2025–present",
+				"title": "Distinguished Professional",
+				"institution": "Faculty of Arts and Humanities. Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2017–2025",
+				"title": "Adjunct Professor",
+				"institution": "Universidad de los Andes",
+				"featured": true
+			},
+			{
+				"period": "2014–2020",
+				"title": "Adjunct Professor",
+				"institution": "Universidad Jorge Tadeo Lozano",
+				"featured": true
+			},
+			{
 				"period": "2025",
 				"title": "Postdoctoral researcher",
-				"institution": "Faculty of Arts and Humanities. Universidad de los Andes"
+				"institution": "Faculty of Arts and Humanities. Universidad de los Andes",
+				"featured": false
 			},
 			{
 				"period": "2023",
 				"title": "Visiting Scholar",
-				"institution": "iSchool (School of Information Sciences), University of Illinois at Urbana-Champaign. United States"
+				"institution": "iSchool (School of Information Sciences), University of Illinois at Urbana-Champaign. United States",
+				"featured": false
 			},
 			{
 				"period": "2020–2024",
 				"title": "Research Assistant",
 				"institution": "Pontificia Universidad Javeriana",
-				"description": "Democracy in Colombia in times of fake news and discourses: local and regional elections. Coordinator: Prof. Andrés Lombana Bermúdez."
+				"description": "Democracy in Colombia in times of fake news and discourses: local and regional elections. Coordinator: Prof. Andrés Lombana Bermúdez.",
+				"featured": false
 			},
 			{
 				"period": "2015",
 				"title": "Junior Researcher",
-				"institution": "Mind, Language and Society Research Group. Colciencias and Universidad de Bogotá Jorge Tadeo Lozano"
+				"institution": "Mind, Language and Society Research Group. Colciencias and Universidad de Bogotá Jorge Tadeo Lozano",
+				"featured": false
 			}
 		],
 		"publications": [

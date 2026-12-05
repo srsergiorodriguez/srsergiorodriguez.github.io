@@ -103,7 +103,7 @@ export const es = {
 	'cv.format': 'Versión del CV',
 	'cv.section.education': 'Educación',
 	'cv.section.teaching': 'Docencia',
-	'cv.section.research': 'Investigación',
+	'cv.section.research': 'Trayectoria',
 	'cv.section.publications': 'Publicaciones',
 	'cv.section.creative': 'Obra creativa',
 	'cv.section.software': 'Software',

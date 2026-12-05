@@ -261,7 +261,7 @@ collections:
             i18n: true
             required: [es]
           - name: research
-            label: Research
+            label: Trajectory and appointments
             widget: list
             i18n: true
             fields: *cv_item_fields
