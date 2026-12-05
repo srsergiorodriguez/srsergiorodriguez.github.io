@@ -2,9 +2,8 @@
 	import RichText from './RichText.svelte';
 	import EntryGallery from './EntryGallery.svelte';
 	import type { Locale } from '../i18n/locales';
-	import type { CodeItem, ComicsItem } from '../content/loaders';
+	import type { GalleryItem } from '../content/loaders';
 
-	type GalleryItem = CodeItem | ComicsItem;
 	type GalleryGroup = { id: string; label: string; items: GalleryItem[] };
 
 	type Props = {

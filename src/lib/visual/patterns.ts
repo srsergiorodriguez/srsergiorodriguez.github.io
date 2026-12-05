@@ -62,6 +62,10 @@ export function buildLines(pattern: BackgroundId, width: number, height: number)
 			x2 = x1;
 		}
 
+		if (pattern === 'wave') {
+			x2 += Math.sin(i * 0.9) * sectW * 0.52;
+		}
+
 		lines.push({ x1, y1: 0, x2, y2: h });
 	}
 
@@ -77,6 +81,10 @@ export function buildLines(pattern: BackgroundId, width: number, height: number)
 		if (pattern === 'offset') {
 			y1 += jitter(sectH * 0.82);
 			y2 = y1;
+		}
+
+		if (pattern === 'wave') {
+			y2 += Math.cos(i * 0.8) * sectH * 0.52;
 		}
 
 		lines.push({ x1: 0, y1, x2: w, y2 });

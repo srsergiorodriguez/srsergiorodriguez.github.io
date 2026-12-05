@@ -67,7 +67,7 @@ src/lib/visual/   GridBackground, patterns.ts, Portrait2D, facet.svelte.ts
 src/lib/skins/    registry.ts, ambient.ts (3D groundwork)
 src/lib/seo/      Seo.svelte
 src/lib/site/     sections.ts, site.ts
-src/content/      academic/, code/, comics/, cv/cv.json, site/site.json
+src/content/      academic/, code/, comics/, music/, cv/cv.json, site/site.json
 src/routes/       [[lang]]/..., [[lang]]/cv/print/+page@.svelte
 static/admin/     Sveltia index.html + config.yml
 static/media/     CMS media, one folder per entry

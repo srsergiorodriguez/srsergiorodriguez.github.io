@@ -135,6 +135,11 @@
 		opacity: 0.7;
 	}
 
+	.grid[data-pattern='wave'] .grid-line {
+		stroke-dasharray: 3 6;
+		opacity: 0.62;
+	}
+
 	.grid[data-pattern='converge'] .grid-line {
 		stroke-dasharray: 3 6;
 		opacity: 0.65;

@@ -137,6 +137,7 @@ collections:
           - { label: Compilations, value: compilations }
           - { label: Zines, value: zines }
           - { label: Collections, value: collections }
+          - { label: Books, value: books }
       - { name: year, label: Year, widget: number, i18n: sync, step: 1, min: 1900, max: 2100 }
       - { name: url, label: URL, widget: string, i18n: sync, required: false }
       - name: media
@@ -146,6 +147,52 @@ collections:
         required: false
         fields:
           - { name: src, label: Image, widget: image, required: true }
+          - { name: alt, label: Alt text, widget: string, required: false }
+          - { name: width, label: Width, widget: number, required: false }
+          - { name: height, label: Height, widget: number, required: false }
+      - name: topics
+        label: Topics
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: topic, label: Topic, widget: string }
+      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
+      - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
+
+  - name: music
+    label: Music
+    label_singular: Music item
+    folder: src/content/music
+    extension: json
+    format: json
+    i18n: true
+    identifier_field: title
+    slug: '{{slug}}'
+    preview_path: /music
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true, required: [es] }
+      - { name: summary, label: Summary, widget: text, i18n: true, required: false }
+      - name: category
+        label: Category
+        widget: select
+        i18n: sync
+        options:
+          - { label: Software, value: software }
+          - { label: Modules, value: modules }
+          - { label: Albums, value: albums }
+          - { label: Videoclips, value: videoclips }
+          - { label: Musical projects, value: projects }
+      - { name: year, label: Year, widget: number, i18n: sync, required: false, step: 1 }
+      - { name: url, label: URL, widget: string, i18n: sync, required: false }
+      - { name: repo, label: Repository URL, widget: string, i18n: sync, required: false }
+      - name: media
+        label: Media
+        widget: object
+        i18n: sync
+        required: false
+        fields:
+          - { name: src, label: Image or GIF, widget: image, required: true }
           - { name: alt, label: Alt text, widget: string, required: false }
           - { name: width, label: Width, widget: number, required: false }
           - { name: height, label: Height, widget: number, required: false }

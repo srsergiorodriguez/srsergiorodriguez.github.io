@@ -6,7 +6,7 @@ Budget: 120 lines, 100 chars/line.
 ## Source layout
 
 ```text
-src/content/{academic,code,comics}/<slug>.json
+src/content/{academic,code,comics,music}/<slug>.json
 src/content/cv/cv.json
 src/content/site/site.json
 static/media/<collection>/<slug>/<file>
@@ -19,12 +19,12 @@ static/media/<collection>/<slug>/<file>
 | `academic` | title, year, type, venue, language, doi/url, authors, topics | `/academic` |
 | `code` | title, category, year, summary, url, repo, media, topics | `/code` |
 | `comics` | title, category, year, summary, url, media | `/comics` |
+| `music` | title, category, year, summary, url, repo, media | `/music` |
 | `cv` | basics, education, positions, teaching, talks, awards, service | `/cv`, `/cv/print` |
 | `site` | nav labels, intros, social links, SEO defaults | shell, metadata |
 
 `type`, `category` and `language` are closed enums; `topics` is a list of normalized
-strings. Future collections (`artworks`, `apps`, `assets`) reuse this envelope and need
-a page, a schema and a CMS block before they exist.
+strings. Future collections need a page, a schema and a CMS block before they exist.
 
 ## Entry shape
 

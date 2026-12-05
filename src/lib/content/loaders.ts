@@ -4,6 +4,7 @@ import {
 	academicEntrySchema,
 	codeEntrySchema,
 	comicsEntrySchema,
+	musicEntrySchema,
 	cvSchema,
 	type AcademicEntry,
 	type AcademicLocale,
@@ -11,6 +12,8 @@ import {
 	type CodeLocale,
 	type ComicsEntry,
 	type ComicsLocale,
+	type MusicEntry,
+	type MusicLocale,
 	type CV
 } from './schema';
 import cvRaw from '../../content/cv/cv.json';
@@ -19,6 +22,8 @@ import siteRaw from '../../content/site/site.json';
 export type AcademicItem = AcademicLocale & { slug: string };
 export type CodeItem = CodeLocale & { slug: string };
 export type ComicsItem = ComicsLocale & { slug: string };
+export type MusicItem = MusicLocale & { slug: string };
+export type GalleryItem = CodeItem | ComicsItem | MusicItem;
 
 export type CVView = {
 	updated: string;
@@ -87,6 +92,11 @@ const comicsModules = import.meta.glob('/src/content/comics/*.json', {
 	import: 'default'
 }) as Record<string, unknown>;
 
+const musicModules = import.meta.glob('/src/content/music/*.json', {
+	eager: true,
+	import: 'default'
+}) as Record<string, unknown>;
+
 const academicEntries = parseCollection<AcademicLocale>(
 	academicEntrySchema as unknown as z.ZodType<WithLocales<AcademicLocale>>,
 	academicModules,
@@ -101,6 +111,11 @@ const comicsEntries = parseCollection<ComicsLocale>(
 	comicsEntrySchema as unknown as z.ZodType<WithLocales<ComicsLocale>>,
 	comicsModules,
 	'comics'
+);
+const musicEntries = parseCollection<MusicLocale>(
+	musicEntrySchema as unknown as z.ZodType<WithLocales<MusicLocale>>,
+	musicModules,
+	'music'
 );
 
 const cv: CV = cvSchema.parse(cvRaw);
@@ -121,6 +136,12 @@ export function getAcademic(locale: Locale): AcademicItem[] {
 
 export function getCode(locale: Locale): CodeItem[] {
 	return codeEntries
+		.map(({ slug, data }) => ({ ...localize(data, locale), slug }))
+		.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || a.title.localeCompare(b.title));
+}
+
+export function getMusic(locale: Locale): MusicItem[] {
+	return musicEntries
 		.map(({ slug, data }) => ({ ...localize(data, locale), slug }))
 		.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || a.title.localeCompare(b.title));
 }

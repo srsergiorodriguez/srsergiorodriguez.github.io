@@ -22,12 +22,14 @@ export default defineConfig({
 					'/academic',
 					'/code',
 					'/comics',
+					'/music',
 					'/cv',
 					'/cv/print',
 					'/en',
 					'/en/academic',
 					'/en/code',
 					'/en/comics',
+					'/en/music',
 					'/en/cv',
 					'/en/cv/print'
 				]

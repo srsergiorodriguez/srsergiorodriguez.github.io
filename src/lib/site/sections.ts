@@ -1,13 +1,13 @@
 import { stripLocale } from '../i18n/locales';
 
-export type SectionId = 'home' | 'academic' | 'code' | 'comics' | 'cv';
-export type BackgroundId = 'calm' | 'grid' | 'jagged' | 'offset' | 'converge';
-export type AccessoryId = 'none' | 'glasses' | 'beret' | 'gear' | 'spiral';
+export type SectionId = 'home' | 'academic' | 'code' | 'comics' | 'music' | 'cv';
+export type BackgroundId = 'calm' | 'grid' | 'jagged' | 'offset' | 'wave' | 'converge';
+export type AccessoryId = 'none' | 'glasses' | 'beret' | 'gear' | 'spiral' | 'music';
 
 export type Section = {
 	id: SectionId;
 	path: string;
-	navKey: 'nav.home' | 'nav.academic' | 'nav.code' | 'nav.comics' | 'nav.cv';
+	navKey: 'nav.home' | 'nav.academic' | 'nav.code' | 'nav.comics' | 'nav.music' | 'nav.cv';
 	background: BackgroundId;
 	accessory: AccessoryId;
 };
@@ -42,6 +42,13 @@ export const sections: Section[] = [
 		accessory: 'beret'
 	},
 	{
+		id: 'music',
+		path: '/music',
+		navKey: 'nav.music',
+		background: 'wave',
+		accessory: 'music'
+	},
+	{
 		id: 'cv',
 		path: '/cv',
 		navKey: 'nav.cv',
@@ -63,6 +70,7 @@ export function sectionFromPath(pathname: string): Section {
 	if (path.startsWith('/academic')) return getSection('academic');
 	if (path.startsWith('/code')) return getSection('code');
 	if (path.startsWith('/comics')) return getSection('comics');
+	if (path.startsWith('/music')) return getSection('music');
 	if (path.startsWith('/cv')) return getSection('cv');
 
 	return getSection('home');

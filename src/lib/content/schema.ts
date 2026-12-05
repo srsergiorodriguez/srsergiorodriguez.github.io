@@ -48,7 +48,7 @@ export const codeEntrySchema = z.object({
 
 const comicsLocaleSchema = z.object({
 	...baseFields,
-	category: z.enum(['online', 'compilations', 'zines', 'collections']),
+	category: z.enum(['online', 'compilations', 'zines', 'collections', 'books']),
 	year: z.number().int().min(1900).max(2100),
 	url: z.string().default(''),
 	media: mediaSchema.optional()
@@ -57,6 +57,20 @@ const comicsLocaleSchema = z.object({
 export const comicsEntrySchema = z.object({
 	es: comicsLocaleSchema,
 	en: comicsLocaleSchema.partial()
+});
+
+const musicLocaleSchema = z.object({
+	...baseFields,
+	category: z.enum(['software', 'modules', 'albums', 'videoclips', 'projects']),
+	year: z.number().int().min(1900).max(2100).optional(),
+	url: z.string().default(''),
+	repo: z.string().default(''),
+	media: mediaSchema.optional()
+});
+
+export const musicEntrySchema = z.object({
+	es: musicLocaleSchema,
+	en: musicLocaleSchema.partial()
 });
 
 const cvItemSchema = z.object({
@@ -107,6 +121,8 @@ export type CodeEntry = z.infer<typeof codeEntrySchema>;
 export type CodeLocale = z.infer<typeof codeLocaleSchema>;
 export type ComicsEntry = z.infer<typeof comicsEntrySchema>;
 export type ComicsLocale = z.infer<typeof comicsLocaleSchema>;
+export type MusicEntry = z.infer<typeof musicEntrySchema>;
+export type MusicLocale = z.infer<typeof musicLocaleSchema>;
 export type CV = z.infer<typeof cvSchema>;
 export type CVItem = z.infer<typeof cvItemSchema>;
 export type CVGroup = z.infer<typeof cvGroupSchema>;

@@ -5,6 +5,7 @@ export const en: Dictionary = {
 	'nav.academic': 'Academic',
 	'nav.code': 'Code + Art',
 	'nav.comics': 'Comics',
+	'nav.music': 'Music',
 	'nav.cv': 'CV',
 	'nav.label': 'Sections',
 
@@ -25,6 +26,9 @@ export const en: Dictionary = {
 	'code.metaTitle': 'Code + Art — Sergio Rodríguez Gómez',
 	'code.metaDescription':
 		'Software, libraries, videogames, electronic literature and interactive essays.',
+	'music.metaTitle': 'Music — Sergio Rodríguez Gómez',
+	'music.metaDescription':
+		'Software, modules, recordings and sound projects by Sergio Rodríguez Gómez.',
 	'comics.metaTitle': 'Comics — Sergio Rodríguez Gómez',
 	'comics.metaDescription':
 		'Comics, zines and publications by the 4mesas collective and independent projects.',
@@ -43,6 +47,9 @@ export const en: Dictionary = {
 	'comics.intro':
 		'**Comics are an integral art: they combine drawing, narration, design, cultural complexity and close interpretation of their audiences**. I am part of the comics collective [4mesas](https://4mesas.github.io/), a community that thinks about and creates comics by collaborating and supporting each member’s individual projects.',
 	'comics.empty': 'No publications in this category.',
+	'music.intro':
+		'Music is another way of researching and playing. This page gathers software, modules, recordings and sound projects that explore generation, listening and the crossing of code, image and sound.',
+	'music.empty': 'No music projects yet.',
 
 	'filters.label': 'Filters',
 	'cv.back': 'Back to CV',
@@ -70,6 +77,12 @@ export const en: Dictionary = {
 	'comics.category.compilations': 'Compilations',
 	'comics.category.zines': 'Zines',
 	'comics.category.collections': 'Collections',
+	'comics.category.books': 'Books',
+	'music.category.software': 'Software',
+	'music.category.modules': 'Modules',
+	'music.category.albums': 'Albums',
+	'music.category.videoclips': 'Videoclips',
+	'music.category.projects': 'Musical projects',
 
 	'common.doi': 'DOI',
 	'common.view': 'View',

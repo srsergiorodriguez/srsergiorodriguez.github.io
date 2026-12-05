@@ -144,6 +144,16 @@
 			</g>
 		</g>
 	</g>
+	<g
+		id="music"
+		class="accessory accessory--music"
+		class:is-active={facet === 'music'}
+		transform="translate(1180 110)"
+	>
+		<path d="M84 0v210" />
+		<circle cx="46" cy="238" r="36" />
+		<path d="M84 0c58 16 98 56 98 112" />
+	</g>
 </svg>
 
 <style>

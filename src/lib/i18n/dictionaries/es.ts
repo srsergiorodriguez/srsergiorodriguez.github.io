@@ -3,6 +3,7 @@ export const es = {
 	'nav.academic': 'Académico',
 	'nav.code': 'Código + Arte',
 	'nav.comics': 'Cómics',
+	'nav.music': 'Música',
 	'nav.cv': 'Hoja de vida',
 	'nav.label': 'Secciones',
 
@@ -23,6 +24,9 @@ export const es = {
 	'code.metaTitle': 'Código + Arte — Sergio Rodríguez Gómez',
 	'code.metaDescription':
 		'Software, librerías, videojuegos, literatura electrónica y ensayos interactivos.',
+	'music.metaTitle': 'Música — Sergio Rodríguez Gómez',
+	'music.metaDescription':
+		'Software, módulos, grabaciones y proyectos sonoros de Sergio Rodríguez Gómez.',
 	'comics.metaTitle': 'Cómics — Sergio Rodríguez Gómez',
 	'comics.metaDescription':
 		'Cómics, zines y publicaciones del colectivo 4mesas y proyectos independientes.',
@@ -42,6 +46,9 @@ export const es = {
 	'comics.intro':
 		'**Los cómics son un arte integral: entremezclan el dibujo, la narración, el diseño, la complejidad cultural y la interpretación cercana de sus audiencias**. Hago parte del colectivo comiquero [4mesas](https://4mesas.github.io/), que piensa y crea cómics colaborando y apoyando mutuamente los proyectos individuales de sus integrantes.',
 	'comics.empty': 'No hay publicaciones en esta categoría.',
+	'music.intro':
+		'La música es otra forma de investigación y juego. Reúno aquí software, módulos, grabaciones y proyectos sonoros que exploran la generación, la escucha y el cruce entre código, imagen y sonido.',
+	'music.empty': 'No hay proyectos musicales todavía.',
 
 	'filters.label': 'Filtros',
 	'cv.back': 'Volver a la hoja de vida',
@@ -69,6 +76,12 @@ export const es = {
 	'comics.category.compilations': 'Compilaciones',
 	'comics.category.zines': 'Zines',
 	'comics.category.collections': 'Colecciones',
+	'comics.category.books': 'Libros',
+	'music.category.software': 'Software',
+	'music.category.modules': 'Módulos',
+	'music.category.albums': 'Álbumes',
+	'music.category.videoclips': 'Videoclips',
+	'music.category.projects': 'Proyectos musicales',
 
 	'common.doi': 'DOI',
 	'common.view': 'Ver',

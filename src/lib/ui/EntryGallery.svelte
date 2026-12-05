@@ -2,10 +2,7 @@
 	import MediaFrame from './MediaFrame.svelte';
 	import { t } from '../i18n/index';
 	import type { Locale } from '../i18n/locales';
-	import type { CodeItem } from '../content/loaders';
-	import type { ComicsItem } from '../content/loaders';
-
-	type GalleryItem = CodeItem | ComicsItem;
+	import type { GalleryItem } from '../content/loaders';
 
 	type Props = {
 		lang: Locale;

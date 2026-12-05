@@ -18,7 +18,7 @@ if (!config.i18n?.locales?.includes('es') || !config.i18n?.locales?.includes('en
 }
 if (config.i18n?.default_locale !== 'es') fail('default locale must be es');
 
-const required = ['academic', 'code', 'comics', 'cv', 'site'];
+const required = ['academic', 'code', 'comics', 'music', 'cv', 'site'];
 const collections = config.collections ?? [];
 const names = collections.map((collection) => collection.name);
 

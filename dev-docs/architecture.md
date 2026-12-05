@@ -62,6 +62,7 @@ type Section = { id: SectionId; path: string;
 | `grid` | academic | straight 10×7 field | dashed 2/6 |
 | `jagged` | code | seeded per-endpoint offsets | dashed 4/5 |
 | `offset` | comics | seeded parallel displacement | solid |
+| `wave` | music | sine-offset verticals and horizontals | dashed |
 | `converge` | cv | edge-to-edge tangents around a central circle | dashed |
 
 - `patterns.ts` returns endpoints from `(width, height, seed)`. Pure and testable.
