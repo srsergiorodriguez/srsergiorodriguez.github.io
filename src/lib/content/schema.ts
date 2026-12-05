@@ -27,9 +27,13 @@ const academicLocaleSchema = z.object({
 	notes: z.string().default('')
 });
 
+const academicTranslationSchema = academicLocaleSchema
+	.partial()
+	.extend({ title: z.string().optional() });
+
 export const academicEntrySchema = z.object({
 	es: academicLocaleSchema,
-	en: academicLocaleSchema.partial()
+	en: academicTranslationSchema
 });
 
 const codeLocaleSchema = z.object({
@@ -41,9 +45,11 @@ const codeLocaleSchema = z.object({
 	media: mediaSchema.optional()
 });
 
+const codeTranslationSchema = codeLocaleSchema.partial().extend({ title: z.string().optional() });
+
 export const codeEntrySchema = z.object({
 	es: codeLocaleSchema,
-	en: codeLocaleSchema.partial()
+	en: codeTranslationSchema
 });
 
 const comicsLocaleSchema = z.object({
@@ -54,9 +60,13 @@ const comicsLocaleSchema = z.object({
 	media: mediaSchema.optional()
 });
 
+const comicsTranslationSchema = comicsLocaleSchema
+	.partial()
+	.extend({ title: z.string().optional() });
+
 export const comicsEntrySchema = z.object({
 	es: comicsLocaleSchema,
-	en: comicsLocaleSchema.partial()
+	en: comicsTranslationSchema
 });
 
 const musicLocaleSchema = z.object({
@@ -68,9 +78,11 @@ const musicLocaleSchema = z.object({
 	media: mediaSchema.optional()
 });
 
+const musicTranslationSchema = musicLocaleSchema.partial().extend({ title: z.string().optional() });
+
 export const musicEntrySchema = z.object({
 	es: musicLocaleSchema,
-	en: musicLocaleSchema.partial()
+	en: musicTranslationSchema
 });
 
 const cvItemSchema = z.object({
