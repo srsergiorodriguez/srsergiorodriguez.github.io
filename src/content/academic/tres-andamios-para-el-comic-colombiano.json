@@ -1,0 +1,29 @@
+{
+	"es": {
+		"title": "Tres andamios para el cómic colombiano",
+		"year": 2024,
+		"type": "article",
+		"venue": "Revista de Estudios Colombianos",
+		"language": "es",
+		"doi": "https://doi.org/10.53556/2eme6b98",
+		"url": "",
+		"authors": [],
+		"topics": ["arte y diseño", "cómics"],
+		"notes": "Vol. 63. Pp. 20-25",
+		"featured": false,
+		"order": 5
+	},
+	"en": {
+		"year": 2024,
+		"type": "article",
+		"venue": "Revista de Estudios Colombianos",
+		"language": "es",
+		"doi": "https://doi.org/10.53556/2eme6b98",
+		"url": "",
+		"authors": [],
+		"topics": ["arte y diseño", "cómics"],
+		"notes": "Vol. 63. Pp. 20-25",
+		"featured": false,
+		"order": 5
+	}
+}

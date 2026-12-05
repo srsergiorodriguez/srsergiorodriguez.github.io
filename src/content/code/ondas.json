@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Ondas",
+		"summary": "Una serie de módulos para el software VCV Rack para la creación de música y sonido generativo.",
+		"category": "software",
+		"url": "https://library.vcvrack.com/?brand=Ondas",
+		"repo": "",
+		"topics": [],
+		"featured": true,
+		"order": 1,
+		"media": {
+			"src": "/media/code/ondas/ondas.jpg",
+			"alt": "Ondas"
+		}
+	},
+	"en": {
+		"title": "Ondas",
+		"summary": "A series of modules for the software VCV rack for the creation of music and generative sound.",
+		"category": "software",
+		"url": "https://library.vcvrack.com/?brand=Ondas",
+		"repo": "",
+		"topics": [],
+		"featured": true,
+		"order": 1,
+		"media": {
+			"src": "/media/code/ondas/ondas.jpg",
+			"alt": "Ondas"
+		}
+	}
+}

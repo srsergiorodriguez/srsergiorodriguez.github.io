@@ -1,0 +1,8 @@
+build/
+docs/
+node_modules/
+.svelte-kit/
+static/media/
+static/cv/
+*.md
+.vscode/

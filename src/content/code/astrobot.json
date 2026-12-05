@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Astrobot",
+		"summary": "Un generador de horóscopos automáticos. Bot de Twitter.",
+		"category": "elit",
+		"url": "https://twitter.com/HeyAstroBot",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 14,
+		"media": {
+			"src": "/media/code/astrobot/astrobot.jpeg",
+			"alt": "Astrobot"
+		}
+	},
+	"en": {
+		"title": "Astrobot",
+		"summary": "An automatic horoscope generator. Twitter Bot.",
+		"category": "elit",
+		"url": "https://twitter.com/HeyAstroBot",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 14,
+		"media": {
+			"src": "/media/code/astrobot/astrobot.jpeg",
+			"alt": "Astrobot"
+		}
+	}
+}

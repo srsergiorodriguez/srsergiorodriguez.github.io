@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "La sociedad del autorregistro",
+		"summary": "Un ensayo interactivo acerca de la identidad como datificación, basado en el ensayo La sociedad del espectáculo de Guy Debord.",
+		"category": "explorables",
+		"url": "https://srsergiorodriguez.github.io/sociedad_autorregistro/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 10,
+		"media": {
+			"src": "/media/code/la-sociedad-del-autorregistro/autorregistro.gif",
+			"alt": "La sociedad del autorregistro"
+		}
+	},
+	"en": {
+		"title": "La sociedad del autorregistro",
+		"summary": "An interactive essay about identity as datification, based on the essay The society of the spectacle by Guy Debord.",
+		"category": "explorables",
+		"url": "https://srsergiorodriguez.github.io/sociedad_autorregistro/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 10,
+		"media": {
+			"src": "/media/code/la-sociedad-del-autorregistro/autorregistro.gif",
+			"alt": "La sociedad del autorregistro"
+		}
+	}
+}

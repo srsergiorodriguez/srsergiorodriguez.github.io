@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Pof",
+		"summary": "Ayuda a POF a eliminar todas las pesadillas tan rápido como puedas sin perder todas tus vidas. Cada pesadilla tiene su propio comportamiento, así que debes encontrar la mejor estrategia para derrotarlas pronto. Cuando avanzas puedes comprar mejoras y proyectiles, escógelos sabiamente para mejorar tu tiempo.",
+		"category": "videogames",
+		"url": "https://srsergior.itch.io/pof",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 12,
+		"media": {
+			"src": "/media/code/pof/pof.gif",
+			"alt": "Pof"
+		}
+	},
+	"en": {
+		"title": "Pof",
+		"summary": "Help POF kill all the monster nightmares as fast as possible and without losing all your lives. Every nightmare has its own behavior, so find the best strategy to defeat each one of them quickly. As you advance, you can buy new weapons and upgrade your stats, choose wisely to improve your times.",
+		"category": "videogames",
+		"url": "https://srsergior.itch.io/pof",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 12,
+		"media": {
+			"src": "/media/code/pof/pof.gif",
+			"alt": "Pof"
+		}
+	}
+}

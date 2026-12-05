@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Elefantes y Jirafas",
+		"summary": "Como parte del colectivo comiquero 4mesas. Una revista inspirada en la estética de los folletines del siglo XIX que trata temas de la historia de Colombia con humor y sátira.",
+		"year": 2023,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 2,
+		"media": {
+			"src": "/media/comics/elefantes-y-jirafas/eyj.jpg",
+			"alt": "Elefantes y Jirafas"
+		}
+	},
+	"en": {
+		"title": "Elefantes y Jirafas",
+		"summary": "As a member of the 4mesas comic book collective. A compilation book of comics about Colombian history, inspired by the aesthetics of 19th century booklets.",
+		"year": 2023,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 2,
+		"media": {
+			"src": "/media/comics/elefantes-y-jirafas/eyj.jpg",
+			"alt": "Elefantes y Jirafas"
+		}
+	}
+}

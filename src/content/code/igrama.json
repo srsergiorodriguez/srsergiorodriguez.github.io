@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "igrama",
+		"summary": "Una interfaz para la creación de dibujos y collages generativos. Basada en la librería Aventura.",
+		"category": "software",
+		"url": "https://srsergiorodriguez.github.io/igrama/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 5,
+		"media": {
+			"src": "/media/code/igrama/igrama.gif",
+			"alt": "igrama"
+		}
+	},
+	"en": {
+		"title": "igrama",
+		"summary": "A graphical interface for creating generative drawings and collages. It is based on the Aventura library.",
+		"category": "software",
+		"url": "https://srsergiorodriguez.github.io/igrama/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 5,
+		"media": {
+			"src": "/media/code/igrama/igrama.gif",
+			"alt": "igrama"
+		}
+	}
+}

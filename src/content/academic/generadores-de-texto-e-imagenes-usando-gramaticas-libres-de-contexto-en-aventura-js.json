@@ -1,0 +1,29 @@
+{
+	"es": {
+		"title": "Generadores de texto e imágenes usando gramáticas libres de contexto en Aventura.js",
+		"year": 2023,
+		"type": "lesson",
+		"venue": "Programming Historian",
+		"language": "es",
+		"doi": "https://doi.org/10.46430/phes0063",
+		"url": "",
+		"authors": [],
+		"topics": ["humanidades digitales", "arte y diseño"],
+		"notes": "Programming Historian en español 7",
+		"featured": false,
+		"order": 7
+	},
+	"en": {
+		"year": 2023,
+		"type": "lesson",
+		"venue": "Programming Historian",
+		"language": "es",
+		"doi": "https://doi.org/10.46430/phes0063",
+		"url": "",
+		"authors": [],
+		"topics": ["humanidades digitales", "arte y diseño"],
+		"notes": "Programming Historian en español 7",
+		"featured": false,
+		"order": 7
+	}
+}

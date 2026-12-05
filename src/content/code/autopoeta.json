@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Autopoeta",
+		"summary": "Un generador de poemas absurdos.",
+		"category": "elit",
+		"url": "https://srsergiorodriguez.github.io/autopoeta/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 13,
+		"media": {
+			"src": "/media/code/autopoeta/autopoeta.gif",
+			"alt": "Autopoeta"
+		}
+	},
+	"en": {
+		"title": "Autopoeta",
+		"summary": "An automatic absurd poem generator.",
+		"category": "elit",
+		"url": "https://srsergiorodriguez.github.io/autopoeta/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 13,
+		"media": {
+			"src": "/media/code/autopoeta/autopoeta.gif",
+			"alt": "Autopoeta"
+		}
+	}
+}

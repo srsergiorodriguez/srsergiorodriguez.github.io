@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Mirla",
+		"summary": "Un sistema para la creación de colecciones digitales y publicaciones crossmedia (físicas y digitales). Basado en el generador de sitios web estáticos Publii.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/mirla-hd/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 7,
+		"media": {
+			"src": "/media/code/mirla/mirla.jpg",
+			"alt": "Mirla"
+		}
+	},
+	"en": {
+		"title": "Mirla",
+		"summary": "A system for creating digital collections and crossmedia publications (fisical and digital). It is based on the static site generator Publii.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/mirla-hd/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 7,
+		"media": {
+			"src": "/media/code/mirla/mirla.jpg",
+			"alt": "Mirla"
+		}
+	}
+}

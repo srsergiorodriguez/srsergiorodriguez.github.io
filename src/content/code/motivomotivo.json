@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "motivomotivo",
+		"summary": "Un programa de diseño geométrico y tipográfico basado en constreñimientos que detonan la creatividad.",
+		"category": "software",
+		"url": "https://srsergior.itch.io/motivomotivo",
+		"repo": "",
+		"topics": [],
+		"featured": true,
+		"order": 0,
+		"media": {
+			"src": "/media/code/motivomotivo/motivomotivo.png",
+			"alt": "motivomotivo"
+		}
+	},
+	"en": {
+		"title": "motivomotivo",
+		"summary": "A geometric and typographic design software based on creative constraints.",
+		"category": "software",
+		"url": "https://srsergior.itch.io/motivomotivo",
+		"repo": "",
+		"topics": [],
+		"featured": true,
+		"order": 0,
+		"media": {
+			"src": "/media/code/motivomotivo/motivomotivo.png",
+			"alt": "motivomotivo"
+		}
+	}
+}

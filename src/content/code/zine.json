@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "¡Zine!",
+		"summary": "Un archivo digital personal de zines y otras publicaciones alternativas.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/zine/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 9,
+		"media": {
+			"src": "/media/code/zine/zine.png",
+			"alt": "¡Zine!"
+		}
+	},
+	"en": {
+		"title": "¡Zine!",
+		"summary": "A personal digital archive of zines and other alternative publications.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/zine/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 9,
+		"media": {
+			"src": "/media/code/zine/zine.png",
+			"alt": "¡Zine!"
+		}
+	}
+}

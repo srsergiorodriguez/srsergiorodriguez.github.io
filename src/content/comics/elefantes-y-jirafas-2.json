@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Elefantes y Jirafas 2",
+		"summary": "Como parte del colectivo comiquero 4mesas. Una revista que revisita autores y personajes de la historia del cómic colombiano.",
+		"year": 2025,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": true,
+		"order": 1,
+		"media": {
+			"src": "/media/comics/elefantes-y-jirafas-2/eyj2.jpg",
+			"alt": "Elefantes y Jirafas 2"
+		}
+	},
+	"en": {
+		"title": "Elefantes y Jirafas 2",
+		"summary": "As a member of the 4mesas comic book collective. A compilation book of comics reinterpret the work of historical authors of comics in Colombia.",
+		"year": 2025,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": true,
+		"order": 1,
+		"media": {
+			"src": "/media/comics/elefantes-y-jirafas-2/eyj2.jpg",
+			"alt": "Elefantes y Jirafas 2"
+		}
+	}
+}

@@ -1,0 +1,23 @@
+@page {
+	size: letter;
+	margin: 0;
+}
+
+@media print {
+	html,
+	body {
+		background: var(--color-print-bg);
+	}
+
+	body {
+		color: var(--color-print-ink);
+	}
+
+	.print-toolbar {
+		display: none !important;
+	}
+
+	a {
+		color: var(--color-print-ink);
+	}
+}

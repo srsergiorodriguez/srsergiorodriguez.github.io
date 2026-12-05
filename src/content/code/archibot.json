@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Archibot",
+		"summary": "Un bot de Twitter que ofrece una serie de funcionalidades para interactuar archivos y colecciones culturales públicas. En Colaboración con Juan A. Umbarila.",
+		"category": "elit",
+		"url": "https://twitter.com/OyeArchiBot",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 15,
+		"media": {
+			"src": "/media/code/archibot/archibot.jpeg",
+			"alt": "Archibot"
+		}
+	},
+	"en": {
+		"title": "Archibot",
+		"summary": "A Twitter bot that offers a series of functionalities for interacting with public cultural archives and collections. In colab with Juan A. Umbarila.",
+		"category": "elit",
+		"url": "https://twitter.com/OyeArchiBot",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 15,
+		"media": {
+			"src": "/media/code/archibot/archibot.jpeg",
+			"alt": "Archibot"
+		}
+	}
+}

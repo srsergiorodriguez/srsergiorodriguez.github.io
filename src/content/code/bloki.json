@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Bloki",
+		"summary": "¿Cuál será el último Bloki en mantenerse de pie en la plataforma? ¡Intenta hacer que el piso de tu contrincante se caiga y evita que se caiga el tuyo! Juego para uno o dos jugadores.",
+		"category": "videogames",
+		"url": "https://srsergior.itch.io/bloki",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 11,
+		"media": {
+			"src": "/media/code/bloki/bloki.gif",
+			"alt": "Bloki"
+		}
+	},
+	"en": {
+		"title": "Bloki",
+		"summary": "What Bloki will be the last standing on the platform? Try to make your opponent fall from the platform and avoid falling! 1 or 2 player game.",
+		"category": "videogames",
+		"url": "https://srsergior.itch.io/bloki",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 11,
+		"media": {
+			"src": "/media/code/bloki/bloki.gif",
+			"alt": "Bloki"
+		}
+	}
+}

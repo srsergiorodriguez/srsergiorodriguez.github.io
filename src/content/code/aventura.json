@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Aventura",
+		"summary": "Una librería de JavaScript para la creación de literatura electrónica. Generadores automáticos de texto e historias interactivas.",
+		"category": "software",
+		"url": "https://github.com/srsergiorodriguez/aventura",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 3,
+		"media": {
+			"src": "/media/code/aventura/aventura.gif",
+			"alt": "Aventura"
+		}
+	},
+	"en": {
+		"title": "Aventura",
+		"summary": "A library for creating electronic literature. Automatic text generators and interactive stories.",
+		"category": "software",
+		"url": "https://github.com/srsergiorodriguez/aventura",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 3,
+		"media": {
+			"src": "/media/code/aventura/aventura.gif",
+			"alt": "Aventura"
+		}
+	}
+}

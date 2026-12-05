@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Antología de Narrativa Gráfica 4 Mesas",
+		"summary": "Como parte del colectivo comiquero 4mesas. Una antología diversa de historias cortas.",
+		"year": 2019,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 4,
+		"media": {
+			"src": "/media/comics/antologia-de-narrativa-grafica-4-mesas/antologia1.jpg",
+			"alt": "Antología de Narrativa Gráfica 4 Mesas"
+		}
+	},
+	"en": {
+		"title": "Antología de Narrativa Gráfica 4 Mesas",
+		"summary": "As a member of the 4mesas comic book collective. A diverse compilation of short  stories.",
+		"year": 2019,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 4,
+		"media": {
+			"src": "/media/comics/antologia-de-narrativa-grafica-4-mesas/antologia1.jpg",
+			"alt": "Antología de Narrativa Gráfica 4 Mesas"
+		}
+	}
+}

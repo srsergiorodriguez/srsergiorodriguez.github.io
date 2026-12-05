@@ -1,0 +1,29 @@
+{
+	"es": {
+		"title": "Hilando saberes: entrecruzamientos de la investigación-creación y la investigación acción participativa. Perspectivas desde la comunicación.",
+		"year": 2025,
+		"type": "chapter",
+		"venue": "Pensar en movimiento. Cátedra Unesco de comunicación",
+		"language": "es",
+		"doi": "https://www.javeriana.edu.co/unesco/pdf/Pensar_en_movimiento_Catedra_Unesco_30anos.pdf",
+		"url": "",
+		"authors": [],
+		"topics": ["comunicación", "investigación creación", "ciencias sociales"],
+		"notes": "Con varios autores. L. Melo González, M. Montenegro, D. Moreno Rodríguez, & J. M. Pereira (Eds.). Editorial Pontificia Universidad JAveriana.",
+		"featured": false,
+		"order": 3
+	},
+	"en": {
+		"year": 2025,
+		"type": "chapter",
+		"venue": "Pensar en movimiento. Cátedra Unesco de comunicación",
+		"language": "es",
+		"doi": "https://www.javeriana.edu.co/unesco/pdf/Pensar_en_movimiento_Catedra_Unesco_30anos.pdf",
+		"url": "",
+		"authors": [],
+		"topics": ["comunicación", "investigación creación", "ciencias sociales"],
+		"notes": "Con varios autores. L. Melo González, M. Montenegro, D. Moreno Rodríguez, & J. M. Pereira (Eds.). Editorial Pontificia Universidad JAveriana.",
+		"featured": false,
+		"order": 3
+	}
+}

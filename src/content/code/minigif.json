@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "MiniGif",
+		"summary": "Una librería de JavaScript para codificar y exportar gifs en el explorador web.",
+		"category": "software",
+		"url": "https://github.com/srsergiorodriguez/minigif",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 6,
+		"media": {
+			"src": "/media/code/minigif/minigif.gif",
+			"alt": "MiniGif"
+		}
+	},
+	"en": {
+		"title": "MiniGif",
+		"summary": "A library for coding and exporting gifs in the web explorer.",
+		"category": "software",
+		"url": "https://github.com/srsergiorodriguez/minigif",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 6,
+		"media": {
+			"src": "/media/code/minigif/minigif.gif",
+			"alt": "MiniGif"
+		}
+	}
+}

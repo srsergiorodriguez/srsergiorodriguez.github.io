@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Tres andamios para el cómic colombiano",
+		"summary": "Artículo académico/cómic sobre la necesidad de construir un sistema sostenible para la producción, interpretación y circulación del cómic colombiano.",
+		"year": 2024,
+		"category": "online",
+		"url": "https://colombianistas.org/ojs/index.php/rec/article/view/300",
+		"topics": [],
+		"featured": true,
+		"order": 0,
+		"media": {
+			"src": "/media/comics/tres-andamios-para-el-comic-colombiano/andamios.jpg",
+			"alt": "Tres andamios para el cómic colombiano"
+		}
+	},
+	"en": {
+		"title": "Tres andamios para el cómic colombiano",
+		"summary": "Academic paper/comic about constructing a sustainable system for the production, circulation and interpretation of colombian comics.",
+		"year": 2024,
+		"category": "online",
+		"url": "https://colombianistas.org/ojs/index.php/rec/article/view/300",
+		"topics": [],
+		"featured": true,
+		"order": 0,
+		"media": {
+			"src": "/media/comics/tres-andamios-para-el-comic-colombiano/andamios.jpg",
+			"alt": "Tres andamios para el cómic colombiano"
+		}
+	}
+}

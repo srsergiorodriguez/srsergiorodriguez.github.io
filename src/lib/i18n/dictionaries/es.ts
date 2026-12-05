@@ -1,0 +1,106 @@
+export const es = {
+	'nav.home': 'Inicio',
+	'nav.academic': 'Académico',
+	'nav.code': 'Código + Arte',
+	'nav.comics': 'Cómics',
+	'nav.cv': 'Hoja de vida',
+	'nav.label': 'Secciones',
+
+	'site.name': 'Sergio Rodríguez Gómez',
+	'site.shortName': 'Sergio Rodríguez',
+	'language.label': 'Cambiar idioma',
+	'language.es': 'Español',
+	'language.en': 'English',
+
+	'ribbon.home': 'Portafolio',
+
+	'home.metaTitle': 'Sergio Rodríguez Gómez — Portafolio',
+	'home.metaDescription':
+		'Portafolio de Sergio Rodríguez Gómez: trabajo académico, código y arte, cómics y hoja de vida.',
+	'academic.metaTitle': 'Académico — Sergio Rodríguez Gómez',
+	'academic.metaDescription':
+		'Publicaciones y proyectos de investigación en humanidades digitales, semiótica y arte.',
+	'code.metaTitle': 'Código + Arte — Sergio Rodríguez Gómez',
+	'code.metaDescription':
+		'Software, librerías, videojuegos, literatura electrónica y ensayos interactivos.',
+	'comics.metaTitle': 'Cómics — Sergio Rodríguez Gómez',
+	'comics.metaDescription':
+		'Cómics, zines y publicaciones del colectivo 4mesas y proyectos independientes.',
+	'cv.metaTitle': 'Hoja de vida — Sergio Rodríguez Gómez',
+	'cv.metaDescription':
+		'Trayectoria académica, docencia, investigación, publicaciones y reconocimientos.',
+
+	'academic.intro':
+		'Mis intereses académicos conectan **la tecnología, la ciencia y el arte**. Trabajo en proyectos que exploran las **humanidades digitales** —usando tecnologías digitales para estudiar temas humanísticos o estudiando lo digital como fenómeno cultural—, que parten de una **aproximación semiótica** para entender las formas del sentido artístico y la investigación científica —como el uso de imágenes como ejercicio de pensamiento en las teorías cibernéticas, o la investigación desde la biosemiótica—, o que usan el **arte como estrategia de exploración intelectual y expresiva** —la literatura electrónica, la programación creativa y los cómics—.',
+	'academic.publications': 'Publicaciones académicas',
+	'academic.empty': 'No hay publicaciones con estos filtros.',
+
+	'code.intro':
+		'Por una parte, construyo **herramientas que facilitan el ejercicio de la creatividad desde la computación**, como software para la manipulación de imágenes y sonido y para la escritura de literatura generativa e hipertextual. Adicionalmente, uso **código para la producción de ensayos y piezas académicas interactivas, videojuegos y obras de arte**.\n\nTambién coordino el [club de programación](https://rchd.com.co/club_programacion/) de la Red Colombiana de Humanidades Digitales.',
+	'code.empty': 'No hay proyectos en esta categoría.',
+
+	'comics.intro':
+		'**Los cómics son un arte integral: entremezclan el dibujo, la narración, el diseño, la complejidad cultural y la interpretación cercana de sus audiencias**. Hago parte del colectivo comiquero [4mesas](https://4mesas.github.io/), que piensa y crea cómics colaborando y apoyando mutuamente los proyectos individuales de sus integrantes.',
+	'comics.empty': 'No hay publicaciones en esta categoría.',
+
+	'filters.label': 'Filtros',
+	'cv.back': 'Volver a la hoja de vida',
+	'filters.type': 'Tipo',
+	'filters.year': 'Año',
+	'filters.topic': 'Tema',
+	'filters.language': 'Idioma',
+	'filters.all': 'Todo',
+	'filters.reset': 'Limpiar filtros',
+	'filters.results': 'resultados',
+	'filters.noResults': 'Sin resultados',
+
+	'type.article': 'Artículo',
+	'type.chapter': 'Capítulo',
+	'type.lesson': 'Lección',
+	'type.commentary': 'Comentario',
+
+	'code.category.software': 'Software',
+	'code.category.collections': 'Colecciones',
+	'code.category.explorables': 'Ensayos interactivos',
+	'code.category.videogames': 'Videojuegos',
+	'code.category.elit': 'Literatura electrónica',
+
+	'comics.category.online': 'En línea',
+	'comics.category.compilations': 'Compilaciones',
+	'comics.category.zines': 'Zines',
+	'comics.category.collections': 'Colecciones',
+
+	'common.doi': 'DOI',
+	'common.view': 'Ver',
+	'common.external': 'se abre en una pestaña nueva',
+	'common.updated': 'Actualizada',
+	'common.download': 'Descargar',
+	'common.print': 'Imprimir',
+	'common.letter': 'Carta',
+
+	'cv.contact': 'Contacto',
+	'cv.email': 'Correo',
+	'cv.website': 'Sitio web',
+	'cv.updated': 'Actualizada',
+	'cv.download': 'Descargar PDF',
+	'cv.print': 'Imprimir hoja de vida',
+	'cv.printHint': 'La versión imprimible usa tamaño carta.',
+	'cv.section.education': 'Educación',
+	'cv.section.training': 'Formación complementaria',
+	'cv.section.teaching': 'Docencia',
+	'cv.section.research': 'Investigación',
+	'cv.section.publications': 'Publicaciones',
+	'cv.section.creative': 'Publicaciones creativas',
+	'cv.section.software': 'Software',
+	'cv.section.awards': 'Reconocimientos',
+	'cv.section.service': 'Servicio',
+
+	'a11y.skip': 'Saltar al contenido',
+	'a11y.external': 'Se abre en una pestaña nueva',
+
+	'notFound.title': 'Esta página no existe',
+	'notFound.text': 'Puede que el enlace haya cambiado o que la página todavía no exista.',
+	'notFound.home': 'Volver al inicio'
+} as const;
+
+export type Dictionary = { [K in keyof typeof es]: string };

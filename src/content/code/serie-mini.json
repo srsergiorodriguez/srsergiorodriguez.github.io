@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Serie Mini",
+		"summary": "El precursor de Mirla. Un sistema para la creación de colecciones digitales. Sigue estándares IIIF e incluye varias formas de visualización de datos.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/serie-mini/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 8,
+		"media": {
+			"src": "/media/code/serie-mini/seriemini.png",
+			"alt": "Serie Mini"
+		}
+	},
+	"en": {
+		"title": "Serie Mini",
+		"summary": "A system for creating digital collections. It follows IIIF standards and multiple types of data vizualizations.",
+		"category": "collections",
+		"url": "https://srsergiorodriguez.github.io/serie-mini/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 8,
+		"media": {
+			"src": "/media/code/serie-mini/seriemini.png",
+			"alt": "Serie Mini"
+		}
+	}
+}

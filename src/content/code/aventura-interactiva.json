@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "aventura interactiva",
+		"summary": "Una interfaz para la creación de historias hipertextextuales. Basada en la librería Aventura.",
+		"category": "software",
+		"url": "https://srsergiorodriguez.github.io/aventura-interactiva/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 4,
+		"media": {
+			"src": "/media/code/aventura-interactiva/aventurainteractiva.gif",
+			"alt": "aventura interactiva"
+		}
+	},
+	"en": {
+		"title": "aventura interactiva",
+		"summary": "A graphical interface for creating hypertextual stories. It is based on the Aventura library.",
+		"category": "software",
+		"url": "https://srsergiorodriguez.github.io/aventura-interactiva/",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 4,
+		"media": {
+			"src": "/media/code/aventura-interactiva/aventurainteractiva.gif",
+			"alt": "aventura interactiva"
+		}
+	}
+}

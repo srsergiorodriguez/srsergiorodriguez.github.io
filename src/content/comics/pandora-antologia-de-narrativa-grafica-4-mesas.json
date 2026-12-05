@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Pandora. Antología de Narrativa Gráfica 4 Mesas",
+		"summary": "Como parte del colectivo comiquero 4mesas. Una antología de historias cortas de ciencia ficción.",
+		"year": 2022,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 3,
+		"media": {
+			"src": "/media/comics/pandora-antologia-de-narrativa-grafica-4-mesas/pandora.jpg",
+			"alt": "Pandora. Antología de Narrativa Gráfica 4 Mesas"
+		}
+	},
+	"en": {
+		"title": "Pandora. Antología de Narrativa Gráfica 4 Mesas",
+		"summary": "As a member of the 4mesas comic book collective. A compilation of short science fiction stories.",
+		"year": 2022,
+		"category": "compilations",
+		"url": "",
+		"topics": [],
+		"featured": false,
+		"order": 3,
+		"media": {
+			"src": "/media/comics/pandora-antologia-de-narrativa-grafica-4-mesas/pandora.jpg",
+			"alt": "Pandora. Antología de Narrativa Gráfica 4 Mesas"
+		}
+	}
+}

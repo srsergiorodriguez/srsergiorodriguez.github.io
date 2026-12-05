@@ -1,0 +1,30 @@
+{
+	"es": {
+		"title": "Bebop",
+		"summary": "Un generador de música para video y videojuegos. Exporta archivos .wav y patrones de Pico-8",
+		"category": "software",
+		"url": "https://srsergior.itch.io/bebop",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 2,
+		"media": {
+			"src": "/media/code/bebop/bebop.gif",
+			"alt": "Bebop"
+		}
+	},
+	"en": {
+		"title": "Bebop",
+		"summary": "A music generator for videogame projects. It exports .wav files and Pico-8 patterns.",
+		"category": "software",
+		"url": "https://srsergior.itch.io/bebop",
+		"repo": "",
+		"topics": [],
+		"featured": false,
+		"order": 2,
+		"media": {
+			"src": "/media/code/bebop/bebop.gif",
+			"alt": "Bebop"
+		}
+	}
+}

@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: srsergiorodriguez/srsergiorodriguez.github.io
+  branch: main
+
+site_url: https://srsergiorodriguez.github.io
+display_url: https://srsergiorodriguez.github.io
+logo_url: https://srsergiorodriguez.github.io/favicon.png
+
+media_folder: static/media
+public_folder: /media
+
+i18n:
+  structure: single_file
+  locales: [es, en]
+  default_locale: es
+
+collections:
+  - name: academic
+    label: Academic
+    label_singular: Publication
+    folder: src/content/academic
+    extension: json
+    format: json
+    i18n: true
+    identifier_field: title
+    slug: '{{slug}}'
+    preview_path: /academic
+    sortable_fields: [year, title]
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: summary, label: Abstract, widget: text, i18n: true, required: false }
+      - { name: year, label: Year, widget: number, i18n: sync, step: 1, min: 1900, max: 2100 }
+      - name: type
+        label: Type
+        widget: select
+        i18n: sync
+        options:
+          - { label: Article, value: article }
+          - { label: Chapter, value: chapter }
+          - { label: Lesson, value: lesson }
+          - { label: Commentary, value: commentary }
+      - { name: venue, label: Venue, widget: string, i18n: sync, required: false }
+      - name: language
+        label: Language
+        widget: select
+        i18n: sync
+        options:
+          - { label: Spanish, value: es }
+          - { label: English, value: en }
+      - { name: doi, label: DOI URL, widget: string, i18n: sync, required: false }
+      - { name: url, label: Other URL, widget: string, i18n: sync, required: false }
+      - name: authors
+        label: Authors
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: author, label: Author, widget: string }
+      - name: topics
+        label: Topics
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: topic, label: Topic, widget: string }
+      - { name: notes, label: Bibliographic notes, widget: text, i18n: sync, required: false }
+      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
+      - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
+
+  - name: code
+    label: Code + Art
+    label_singular: Project
+    folder: src/content/code
+    extension: json
+    format: json
+    i18n: true
+    identifier_field: title
+    slug: '{{slug}}'
+    preview_path: /code
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: summary, label: Summary, widget: text, i18n: true, required: false }
+      - name: category
+        label: Category
+        widget: select
+        i18n: sync
+        options:
+          - { label: Software, value: software }
+          - { label: Collections, value: collections }
+          - { label: Interactive essays, value: explorables }
+          - { label: Videogames, value: videogames }
+          - { label: Electronic literature, value: elit }
+      - { name: year, label: Year, widget: number, i18n: sync, required: false, step: 1 }
+      - { name: url, label: Project URL, widget: string, i18n: sync, required: false }
+      - { name: repo, label: Repository URL, widget: string, i18n: sync, required: false }
+      - name: media
+        label: Media
+        widget: object
+        i18n: sync
+        required: false
+        fields:
+          - { name: src, label: Image or GIF, widget: image, required: true }
+          - { name: alt, label: Alt text, widget: string, required: false }
+          - { name: width, label: Width, widget: number, required: false }
+          - { name: height, label: Height, widget: number, required: false }
+      - name: topics
+        label: Topics
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: topic, label: Topic, widget: string }
+      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
+      - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
+
+  - name: comics
+    label: Comics
+    label_singular: Comic
+    folder: src/content/comics
+    extension: json
+    format: json
+    i18n: true
+    identifier_field: title
+    slug: '{{slug}}'
+    preview_path: /comics
+    sortable_fields: [year, title]
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: summary, label: Summary, widget: text, i18n: true, required: false }
+      - name: category
+        label: Category
+        widget: select
+        i18n: sync
+        options:
+          - { label: Online, value: online }
+          - { label: Compilations, value: compilations }
+          - { label: Zines, value: zines }
+          - { label: Collections, value: collections }
+      - { name: year, label: Year, widget: number, i18n: sync, step: 1, min: 1900, max: 2100 }
+      - { name: url, label: URL, widget: string, i18n: sync, required: false }
+      - name: media
+        label: Media
+        widget: object
+        i18n: sync
+        required: false
+        fields:
+          - { name: src, label: Image, widget: image, required: true }
+          - { name: alt, label: Alt text, widget: string, required: false }
+          - { name: width, label: Width, widget: number, required: false }
+          - { name: height, label: Height, widget: number, required: false }
+      - name: topics
+        label: Topics
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: topic, label: Topic, widget: string }
+      - { name: featured, label: Featured, widget: boolean, i18n: sync, required: false }
+      - { name: order, label: Order, widget: number, i18n: sync, required: false, step: 1 }
+
+  - name: cv
+    label: CV
+    files:
+      - name: cv
+        label: Curriculum vitae
+        file: src/content/cv/cv.json
+        i18n: true
+        fields:
+          - { name: headline, label: Headline, widget: string, i18n: true }
+          - name: updated
+            label: Updated
+            widget: datetime
+            date_format: YYYY-MM-DD
+            time_format: false
+            i18n: sync
+          - name: contact
+            label: Contact
+            widget: object
+            i18n: sync
+            fields:
+              - { name: name, label: Full name, widget: string }
+              - { name: email, label: Email, widget: string }
+              - { name: location, label: Location, widget: string }
+              - { name: website, label: Website, widget: string }
+              - { name: affiliation, label: Affiliation, widget: string, required: false }
+          - name: education
+            label: Education
+            widget: list
+            i18n: true
+            fields: &cv_item_fields
+              - { name: period, label: Period, widget: string, i18n: true }
+              - { name: title, label: Title, widget: string, i18n: true }
+              - {
+                  name: institution,
+                  label: Institution,
+                  widget: string,
+                  i18n: true,
+                  required: false
+                }
+              - { name: program, label: Program, widget: string, i18n: true, required: false }
+              - { name: description, label: Description, widget: text, i18n: true, required: false }
+              - { name: location, label: Location, widget: string, i18n: true, required: false }
+          - name: training
+            label: Training
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+          - name: teaching
+            label: Teaching
+            widget: list
+            i18n: true
+            fields:
+              - { name: label, label: Level, widget: string, i18n: true }
+              - name: items
+                label: Courses
+                widget: list
+                i18n: true
+                fields: *cv_item_fields
+          - name: research
+            label: Research
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+          - name: publications
+            label: Publications
+            widget: list
+            i18n: sync
+            field: { name: slug, label: Academic entry slug, widget: string }
+          - name: creative
+            label: Creative publications
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+          - name: software
+            label: Software
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+          - name: awards
+            label: Awards
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+          - name: service
+            label: Service
+            widget: list
+            i18n: true
+            fields: *cv_item_fields
+
+  - name: site
+    label: Site
+    files:
+      - name: site
+        label: Site settings
+        file: src/content/site/site.json
+        fields:
+          - { name: name, label: Name, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: website, label: Website, widget: string }
+          - { name: github, label: GitHub, widget: string }

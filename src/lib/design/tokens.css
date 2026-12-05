@@ -1,0 +1,67 @@
+:root {
+	/* Color */
+	--color-bg: #f0f5f4;
+	--color-ink: #101010;
+	--color-ink-muted: #4c5352;
+	--color-line: #101010;
+	--color-surface: #ffffff;
+	--color-focus: #1c6ed5;
+	--color-wash: color-mix(in srgb, var(--color-bg) 84%, transparent);
+	--color-wash-strong: color-mix(in srgb, var(--color-bg) 92%, transparent);
+	--color-rule: color-mix(in srgb, var(--color-line) 22%, transparent);
+	--color-print-bg: #fff;
+	--color-print-ink: #000;
+	--color-print-muted: #222;
+	--color-print-rule: #b3b3b3;
+
+	/* Type */
+	--font-body: 'Libre Franklin Variable', 'Libre Franklin', system-ui, sans-serif;
+	--font-display: 'Raleway Variable', 'Raleway', system-ui, sans-serif;
+	--text-xs: 0.75rem;
+	--text-sm: 0.875rem;
+	--text-base: 1rem;
+	--text-lg: 1.125rem;
+	--text-xl: 1.375rem;
+	--text-section: 1.5rem;
+	--text-2xl: 1.75rem;
+	--text-3xl: 2.25rem;
+	--text-display: clamp(2.6rem, 6.4vw, 4rem);
+	--leading-tight: 1.04;
+	--leading-snug: 1.25;
+	--leading-body: 1.62;
+	--tracking-label: 0.08em;
+
+	/* Space */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+	--space-9: 6rem;
+	--space-10: 8rem;
+
+	/* Layout */
+	--container: 70rem;
+	--measure: 66ch;
+	--border: 1px;
+	--radius-sm: 2px;
+	--header-portrait: clamp(3.75rem, 7.5vw, 5.5rem);
+	--hero-portrait: min(76vw, 32rem);
+
+	/* Motion */
+	--dur-fast: 140ms;
+	--dur-base: 240ms;
+	--dur-slow: 480ms;
+	--dur-invert: 700ms;
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+	--ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+	/* Layers */
+	--z-bg: 0;
+	--z-content: 1;
+	--z-nav: 10;
+	--z-overlay: 100;
+}
